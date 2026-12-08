@@ -1,0 +1,470 @@
+[
+  {
+    "id": "MAT-G01",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Segun la guia AMV de Matematicas Financieras, el Valor Presente Neto (VPN) de un proyecto es:",
+    "opciones": {
+      "A": "La suma aritmetica de todos los flujos de caja del proyecto, sin descontar",
+      "B": "El valor presente, en el momento cero, de todos los flujos de caja, incluido el inicial, descontados a la tasa minima requerida de retorno",
+      "C": "La tasa de interes que hace que los ingresos igualen a los egresos del proyecto",
+      "D": "El valor futuro de los flujos de caja positivos reinvertidos a la tasa de oportunidad"
+    },
+    "respuesta": "B",
+    "explicacion": "El VPN es el valor presente en el momento cero de todos los flujos de caja, incluido el inicial, descontados a la tasa minima requerida de retorno (tasa de interes de oportunidad). La opcion C describe la TIR."
+  },
+  {
+    "id": "MAT-G02",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un proyecto evaluado a la tasa minima requerida por el inversionista arroja un VPN exactamente igual a cero. Segun la guia AMV, que se concluye?",
+    "opciones": {
+      "A": "El proyecto se rechaza porque no genera ninguna rentabilidad",
+      "B": "El proyecto se acepta, pues renta exactamente la tasa exigida",
+      "C": "El proyecto pierde dinero equivalente a la inversion inicial",
+      "D": "No se puede concluir nada sin calcular el valor futuro del proyecto"
+    },
+    "respuesta": "B",
+    "explicacion": "Si el VPN es igual a cero o positivo, el proyecto se acepta: con VPN = 0 renta exactamente la tasa exigida y con VPN > 0 renta mas de lo exigido. Un VPN de cero no significa rentabilidad nula sino rentabilidad igual a la tasa de descuento usada."
+  },
+  {
+    "id": "MAT-G03",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un proyecto tiene un VPN negativo calculado a la tasa de oportunidad del inversionista. Cual es la interpretacion correcta?",
+    "opciones": {
+      "A": "El proyecto renta por debajo de la tasa minima exigida y debe rechazarse",
+      "B": "El proyecto tiene una TIR negativa necesariamente",
+      "C": "El proyecto genera perdidas contables en todos sus periodos",
+      "D": "El proyecto debe aceptarse si su TIR es positiva"
+    },
+    "respuesta": "A",
+    "explicacion": "Un VPN negativo indica que el proyecto renta por debajo de la tasa minima exigida (destruye valor) y se rechaza. No implica que la TIR sea negativa: puede ser positiva pero menor que la tasa exigida, como el bono del ejemplo 3 de la guia (TIR 6,25% frente a 9% exigido)."
+  },
+  {
+    "id": "MAT-G04",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "En la guia AMV, el VP de un proyecto (el valor presente de los flujos futuros SIN restar la inversion inicial) resulta en $63.404.471 a una tasa del 9% E.A. Que significa esa cifra?",
+    "opciones": {
+      "A": "Es la ganancia neta del proyecto en pesos de hoy",
+      "B": "Es el valor maximo que podria invertirse hoy en el proyecto y aun asi obtener el 9% E.A. requerido",
+      "C": "Es el valor futuro del proyecto al final de su vida util",
+      "D": "Es la inversion minima necesaria para que la TIR supere el 9% E.A."
+    },
+    "respuesta": "B",
+    "explicacion": "El VP (sin restar el flujo inicial) indica cuanto podria pagarse como maximo hoy por los flujos futuros y aun asi obtener la tasa requerida. En el ejemplo de la guia, podria invertirse hasta $63.404.471 en la alternativa y aun asi obtener el 9% E.A. La ganancia neta en pesos de hoy es el VPN, no el VP."
+  },
+  {
+    "id": "MAT-G05",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "La Tasa Interna de Retorno (TIR) de un proyecto se define como:",
+    "opciones": {
+      "A": "La tasa minima que el inversionista exige a sus inversiones",
+      "B": "La tasa de interes que hace que el VPN del proyecto sea igual a cero",
+      "C": "El promedio aritmetico de las rentabilidades anuales del proyecto",
+      "D": "La tasa de reinversion efectiva de los flujos positivos del proyecto"
+    },
+    "respuesta": "B",
+    "explicacion": "La TIR es la tasa de interes que hace igual a cero el VPN, es decir, la que iguala los ingresos y los egresos del proyecto en un mismo punto del tiempo. La tasa minima exigida (opcion A) es la tasa de oportunidad con la que se compara la TIR."
+  },
+  {
+    "id": "MAT-G06",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Que supuesto implicito tiene la TIR, segun la guia AMV de Matematicas Financieras?",
+    "opciones": {
+      "A": "Que los flujos de caja positivos se reinvierten a la tasa libre de riesgo",
+      "B": "Que los flujos de caja se reinvierten a la misma TIR durante toda la vida del proyecto",
+      "C": "Que todos los flujos de caja del proyecto son iguales",
+      "D": "Que la inflacion es igual a cero durante la vida del proyecto"
+    },
+    "respuesta": "B",
+    "explicacion": "La TIR supone la reinversion de los flujos de caja a la misma tasa TIR durante toda la vida del proyecto, aunque esto es improbable. Cuando se conoce la tasa de reinversion de los flujos positivos, se calcula la TIR modificada o Rendimiento Compuesto al Vencimiento (RCV)."
+  },
+  {
+    "id": "MAT-G07",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "La TIR calculada cuando se conoce la tasa a la que se reinvierten los flujos de caja positivos se conoce como:",
+    "opciones": {
+      "A": "TIR nominal",
+      "B": "TIR modificada o Rendimiento Compuesto al Vencimiento (RCV)",
+      "C": "Tasa de oportunidad",
+      "D": "Valor presente neto ajustado"
+    },
+    "respuesta": "B",
+    "explicacion": "Segun la guia, la TIR calculada cuando se conoce la tasa de reinversion de los flujos de caja positivos se conoce como TIR modificada o Rendimiento Compuesto al Vencimiento (RCV)."
+  },
+  {
+    "id": "MAT-G08",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Se calcula la TIR de un proyecto cuyos flujos de caja netos son MENSUALES y el resultado es 1,5%. Como debe interpretarse esa tasa?",
+    "opciones": {
+      "A": "Como 1,5% efectivo anual",
+      "B": "Como 1,5% efectivo mensual, que equivale a cerca de 19,56% E.A.",
+      "C": "Como 1,5% nominal anual mes vencido",
+      "D": "Como 18% efectivo anual (1,5% x 12)"
+    },
+    "respuesta": "B",
+    "explicacion": "La TIR resulta efectiva segun la periodicidad del flujo de caja. Con flujos mensuales, la TIR es una tasa efectiva mensual: (1+0,015)^12 - 1 = 19,56% E.A. Multiplicar por 12 (opcion D) da la tasa nominal anual mes vencido (18% N.A.M.V.), no la efectiva."
+  },
+  {
+    "id": "MAT-G09",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Al ingresar un flujo de caja en la calculadora financiera para hallar el VPN o la TIR, en uno de los periodos intermedios el proyecto no tiene flujo. Que recomienda la guia AMV?",
+    "opciones": {
+      "A": "Omitir ese periodo y continuar con el siguiente flujo",
+      "B": "Ingresar cero (0) en ese periodo; de lo contrario la herramienta no lo tendra en cuenta",
+      "C": "Repartir el flujo del periodo siguiente entre ambos periodos",
+      "D": "Ingresar el flujo del periodo anterior con signo negativo"
+    },
+    "respuesta": "B",
+    "explicacion": "Cuando en alguno de los periodos no hay flujo de caja, se debe ingresar cero (0); de lo contrario la calculadora no tendra en cuenta dicho periodo y desplazara los flujos posteriores. La guia recomienda ademas trabajar con la menor periodicidad del flujo, netear los flujos de un mismo periodo y registrar ingresos y egresos con signos opuestos."
+  },
+  {
+    "id": "MAT-G10",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un proyecto tiene flujos mensuales y trimestrales, y en algunos meses hay tanto un ingreso como un egreso. Segun la guia AMV, como deben ingresarse a la calculadora para calcular la TIR?",
+    "opciones": {
+      "A": "Con periodicidad trimestral, sumando los flujos mensuales de cada trimestre",
+      "B": "Con periodicidad mensual, registrando en cada mes el flujo de caja neto (ingresos menos egresos)",
+      "C": "Con periodicidad anual, para obtener directamente la tasa E.A.",
+      "D": "Ingresando primero todos los ingresos y luego todos los egresos"
+    },
+    "respuesta": "B",
+    "explicacion": "Debe trabajarse con la menor periodicidad del flujo de caja (mensual, si hay flujos mensuales y trimestrales) y, cuando en un mismo periodo hay varios flujos, calcular el flujo neto, pues la herramienta solo recibe un flujo por periodo."
+  },
+  {
+    "id": "MAT-G11",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un inversionista exige el 14% E.A. y un proyecto tiene una TIR de 12% E.A. Que decision corresponde, segun el criterio de la TIR?",
+    "opciones": {
+      "A": "Aceptarlo, porque la TIR es positiva",
+      "B": "Rechazarlo, porque la TIR es menor que la tasa minima requerida",
+      "C": "Aceptarlo, porque la diferencia es de solo 2 puntos porcentuales",
+      "D": "No se puede decidir sin conocer el VP del proyecto"
+    },
+    "respuesta": "B",
+    "explicacion": "Si la TIR es igual o mayor que la tasa minima requerida de retorno, el proyecto se acepta; si es menor, se rechaza. Con TIR de 12% frente a 14% exigido, el proyecto se rechaza (ademas, su VPN al 14% seria negativo)."
+  },
+  {
+    "id": "MAT-G12",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un proyecto requiere una inversion de $50.000.000 y genera flujos de $15.000.000, $20.000.000 y $25.000.000 al final de los anos 1, 2 y 3. Si el inversionista exige el 12% E.A., cual es el VPN y que se decide?",
+    "opciones": {
+      "A": "VPN = -$2.868.759; se rechaza",
+      "B": "VPN = $10.000.000; se acepta",
+      "C": "VPN = $47.131.241; se acepta",
+      "D": "VPN = $2.868.759; se acepta"
+    },
+    "respuesta": "A",
+    "explicacion": "VPN = -50.000.000 + 15.000.000/1,12 + 20.000.000/1,12^2 + 25.000.000/1,12^3 = -$2.868.759. Como es negativo, el proyecto renta menos del 12% exigido y se rechaza. $10.000.000 es la suma sin descontar y $47.131.241 es el VP sin restar la inversion."
+  },
+  {
+    "id": "MAT-G13",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un titulo se compra hoy por $80.000.000, no paga flujos intermedios y paga $106.480.000 al final del ano 3. Cual es su TIR?",
+    "opciones": {
+      "A": "10,00% E.A.",
+      "B": "11,10% E.A.",
+      "C": "33,10% E.A.",
+      "D": "9,52% E.A."
+    },
+    "respuesta": "A",
+    "explicacion": "La TIR cumple 80.000.000 = 106.480.000/(1+i)^3, luego i = (106.480.000/80.000.000)^(1/3) - 1 = 1,331^(1/3) - 1 = 10,00% E.A. 11,10% es el rendimiento simple promedio (33,10%/3) y 33,10% es la rentabilidad acumulada en los 3 anos, no la tasa efectiva anual."
+  },
+  {
+    "id": "MAT-G14",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un proyecto cuesta $30.000.000 y genera $13.000.000 al final de cada uno de los proximos 3 anos. Su VPN es positivo al 10% E.A. y negativo al 15% E.A. Que se puede afirmar de su TIR?",
+    "opciones": {
+      "A": "Es menor que 10% E.A.",
+      "B": "Esta entre 10% y 15% E.A.",
+      "C": "Es mayor que 15% E.A.",
+      "D": "Es exactamente 12,5% E.A., el promedio de ambas tasas"
+    },
+    "respuesta": "B",
+    "explicacion": "VPN(10%) = $2.329.076 y VPN(15%) = -$318.073. Como el VPN cambia de signo entre ambas tasas, la TIR (tasa con VPN = 0) esta entre 10% y 15% E.A.; es el metodo de tanteo que describe la guia. Con la calculadora se obtiene TIR = 14,36% E.A., que no coincide con el promedio simple de las dos tasas."
+  },
+  {
+    "id": "MAT-G15",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Segun la guia AMV, cual de las siguientes NO es una caracteristica de una anualidad?",
+    "opciones": {
+      "A": "Todos los flujos son de igual valor",
+      "B": "Todos los pagos se hacen a iguales intervalos de tiempo",
+      "C": "Los pagos aumentan cada periodo en proporcion a la inflacion",
+      "D": "A todos los pagos se les aplica la misma tasa de interes"
+    },
+    "respuesta": "C",
+    "explicacion": "Una anualidad es una serie uniforme de flujos: todos de igual valor, numero de pagos igual al numero de periodos, pagos a intervalos iguales y la misma tasa de interes para todos. Pagos que crecen con la inflacion no forman una serie uniforme."
+  },
+  {
+    "id": "MAT-G16",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Una anualidad diferida se caracteriza porque:",
+    "opciones": {
+      "A": "Los pagos se hacen al inicio de cada periodo",
+      "B": "El primer pago se realiza despues de que transcurre cierto numero de periodos diferidos",
+      "C": "Los pagos cambian de valor despues del periodo de gracia",
+      "D": "La tasa de interes cambia en cada periodo"
+    },
+    "respuesta": "B",
+    "explicacion": "La anualidad diferida es un conjunto de pagos iguales en intervalos iguales cuyo primer pago comienza despues de que transcurre cierto numero de periodos diferidos. Su valor presente es VP = A[(1-(1+i)^-n)/i](1+i)^-m, donde m es el numero de periodos diferidos."
+  },
+  {
+    "id": "MAT-G17",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Se financia una compra con 10 cuotas mensuales iguales de $500.000, la primera de las cuales se paga al final del mes 4. Con una tasa del 1,5% mensual, cual es el valor de contado de la compra?",
+    "opciones": {
+      "A": "$4.409.666",
+      "B": "$4.611.092",
+      "C": "$4.344.498",
+      "D": "$5.000.000"
+    },
+    "respuesta": "A",
+    "explicacion": "Es una anualidad diferida: la anualidad se lleva al mes 3 (un periodo antes del primer pago) y de alli al momento 0. VP = 500.000 x [(1-1,015^-10)/0,015] x 1,015^-3 = $4.611.092 x 1,015^-3 = $4.409.666. Descontar 4 periodos en lugar de 3 es el error tipico (da $4.344.498)."
+  },
+  {
+    "id": "MAT-G18",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un banco presta $20.000.000 a 36 cuotas mensuales iguales y vencidas, a una tasa del 18% E.A. Cual es el valor aproximado de la cuota?",
+    "opciones": {
+      "A": "$709.736",
+      "B": "$723.048",
+      "C": "$555.556",
+      "D": "$912.796"
+    },
+    "respuesta": "A",
+    "explicacion": "Primero se convierte la tasa a la periodicidad de los pagos: i = 1,18^(1/12) - 1 = 1,3888% mensual. Luego A = VP x i / (1-(1+i)^-n) = 20.000.000 x 1,3888% / (1-(1+1,3888%)^-36) = $709.736. Usar 18%/12 = 1,5% (tratar la E.A. como nominal) da $723.048, que es incorrecto."
+  },
+  {
+    "id": "MAT-G19",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Una persona quiere tener $30.000.000 dentro de 24 meses haciendo depositos mensuales iguales al final de cada mes en un fondo que reconoce el 1% mensual. Cuanto debe depositar cada mes?",
+    "opciones": {
+      "A": "$1.112.204",
+      "B": "$1.250.000",
+      "C": "$1.412.204",
+      "D": "$984.458"
+    },
+    "respuesta": "A",
+    "explicacion": "Es el valor futuro de una anualidad vencida despejando la cuota: A = VF x i / ((1+i)^n - 1) = 30.000.000 x 0,01 / (1,01^24 - 1) = $1.112.204. La opcion con la formula (1-(1+i)^-n) usa el factor de valor presente, que corresponde a un credito de $30.000.000 hoy, no a una meta futura."
+  },
+  {
+    "id": "MAT-G20",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un ahorrador deposita $5.000.000 al final de cada semestre durante 3 semestres en una cuenta que paga el 10% E.A. Cual es su saldo al final del semestre 3?",
+    "opciones": {
+      "A": "$15.744.044",
+      "B": "$15.762.500",
+      "C": "$15.000.000",
+      "D": "$16.550.000"
+    },
+    "respuesta": "A",
+    "explicacion": "La tasa se lleva a la periodicidad de los depositos: i = 1,10^(1/2) - 1 = 4,8809% semestral. VF = 5.000.000 x ((1+i)^3 - 1)/i = $15.744.044. Usar 10%/2 = 5% semestral (tratar la E.A. como nominal) da $15.762.500."
+  },
+  {
+    "id": "MAT-G21",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Segun la guia AMV, el Indicador Basico de Referencia (IBR) se publica para los plazos de:",
+    "opciones": {
+      "A": "1 dia (overnight), 1 mes, 3 meses y 6 meses",
+      "B": "30, 60, 90 y 180 dias de CDT",
+      "C": "Unicamente 90 dias",
+      "D": "1, 3, 5 y 10 anos"
+    },
+    "respuesta": "A",
+    "explicacion": "El IBR es una tasa de referencia de corto plazo, en pesos, con plazos de 1 dia, 1 mes, 3 meses y 6 meses; refleja el precio al que los bancos estan dispuestos a captar u ofrecer recursos en el mercado monetario. Los plazos de 1, 3 y 6 meses se basan en la cotizacion de swaps OIS. La referencia a CDT a 90 dias corresponde a la DTF."
+  },
+  {
+    "id": "MAT-G22",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "La DTF se calcula como:",
+    "opciones": {
+      "A": "El promedio simple de las tasas de colocacion de los bancos a un ano",
+      "B": "El promedio ponderado de las tasas de captacion de los CDT a 90 dias de bancos, corporaciones financieras y companias de financiamiento, con vigencia semanal",
+      "C": "La tasa de intervencion del Banco de la Republica mas un margen",
+      "D": "La mediana de las cotizaciones de swaps OIS a 3 meses"
+    },
+    "respuesta": "B",
+    "explicacion": "La DTF es el promedio ponderado (por monto) de las tasas de interes de captacion que las entidades reconocen a los CDT a 90 dias; su vigencia es semanal y se expresa como nominal trimestre anticipado. La mediana de cotizaciones OIS describe el IBR."
+  },
+  {
+    "id": "MAT-G23",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Segun la guia AMV, cual de las siguientes afirmaciones sobre la UVR es correcta?",
+    "opciones": {
+      "A": "La calcula el DANE y refleja la variacion de la tasa de cambio",
+      "B": "Refleja el poder adquisitivo de la moneda con base en la variacion del IPC del mes inmediatamente anterior; la definio la Ley 546 de 1999 y la certifica el Banco de la Republica",
+      "C": "Es una tasa nominal trimestre anticipado que se usa para CDT",
+      "D": "Se ajusta una vez al ano con la inflacion del ano anterior"
+    },
+    "respuesta": "B",
+    "explicacion": "La UVR refleja el poder adquisitivo de la moneda con base en la variacion del IPC del mes inmediatamente anterior, se usa en creditos de vivienda (y en TES UVR), fue definida por la Ley 546 de 1999 y la certifica el Banco de la Republica. Su valor cambia diariamente, no una vez al ano."
+  },
+  {
+    "id": "MAT-G24",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Por que la tasa de un titulo indexado a IPC + spread se calcula como (1+IPC)(1+spread) - 1 y no como IPC + spread?",
+    "opciones": {
+      "A": "Porque el IPC es una tasa nominal y el spread es anticipado",
+      "B": "Porque ambas son tasas efectivas y dos tasas efectivas no se pueden sumar o restar directamente",
+      "C": "Porque la Superintendencia Financiera prohibe sumar tasas",
+      "D": "Porque el spread siempre se expresa en unidades de UVR"
+    },
+    "respuesta": "B",
+    "explicacion": "El IPC representa una tasa compuesta de las variaciones de los ultimos 12 meses (efectiva) y el spread tambien se expresa de forma efectiva; como dos tasas efectivas no se pueden sumar directamente, la tasa total es una tasa combinada: (1+IPC)(1+spread) - 1. En cambio, DTF + spread e IBR + spread si se suman porque ambos componentes son nominales."
+  },
+  {
+    "id": "MAT-G25",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "La UVR del 15 de un mes es 380,0000. La variacion mensual del IPC del mes anterior fue 0,40% y el periodo de calculo tiene 31 dias. Cual es la UVR 10 dias despues de iniciado el periodo de calculo?",
+    "opciones": {
+      "A": "380,4897",
+      "B": "381,5200",
+      "C": "380,5067",
+      "D": "384,7318"
+    },
+    "respuesta": "A",
+    "explicacion": "Formula del Banco de la Republica: UVRt = UVR15 x (1+IPC)^(t/d) = 380 x 1,004^(10/31) = 380,4897. Aplicar todo el 0,40% (t/d = 1) da el valor al final del periodo de calculo, no a los 10 dias."
+  },
+  {
+    "id": "MAT-G26",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un credito de vivienda en UVR cobra UVR + 5% E.A. Si la inflacion esperada es 4,5% E.A., cual es la tasa efectiva anual del credito en pesos?",
+    "opciones": {
+      "A": "9,725% E.A.",
+      "B": "9,500% E.A.",
+      "C": "0,500% E.A.",
+      "D": "0,478% E.A."
+    },
+    "respuesta": "A",
+    "explicacion": "La tasa en pesos se obtiene combinando las tasas: (1+5%)(1+4,5%) - 1 = 9,725% E.A. Sumar 5% + 4,5% = 9,5% ignora que se trata de dos tasas efectivas."
+  },
+  {
+    "id": "MAT-G27",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un credito esta pactado a IBR 1 mes + 2% N.M.V. Si el IBR a un mes vigente es 9% N.M.V., cual es la tasa efectiva anual del credito?",
+    "opciones": {
+      "A": "11,57% E.A.",
+      "B": "11,00% E.A.",
+      "C": "11,18% E.A.",
+      "D": "11,38% E.A."
+    },
+    "respuesta": "A",
+    "explicacion": "Como el IBR y el spread estan en los mismos terminos nominales, se suman linealmente: 9% + 2% = 11% N.M.V. Luego: periodica = 11%/12 = 0,9167% M.V. y E.A. = (1+0,9167%)^12 - 1 = 11,57%. Combinar geometricamente (opcion de 11,18%) es el procedimiento del IPC, no del IBR."
+  },
+  {
+    "id": "MAT-G28",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Una inversion paga DTF + 3% y la DTF vigente es 8% T.A. (nominal anual trimestre anticipado). Trabajando en base 360, cual es la tasa efectiva anual?",
+    "opciones": {
+      "A": "11,80% E.A.",
+      "B": "11,00% E.A.",
+      "C": "11,46% E.A.",
+      "D": "11,24% E.A."
+    },
+    "respuesta": "A",
+    "explicacion": "1) Tasa nominal total: 8% + 3% = 11% N.T.A. 2) Periodica anticipada: 11%/4 = 2,7500% T.A. 3) Vencida: 2,7500%/(1-2,7500%) = 2,8278% T.V. 4) E.A. = (1+2,8278%)^(360/90) - 1 = 11,80%. Capitalizar la tasa anticipada sin convertirla a vencida da 11,46%."
+  },
+  {
+    "id": "MAT-G29",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Usando la formula de componentes de la tasa de interes ic = (1+ir)(1+if)(1+ip)(1+il)(1+iv) - 1, cual es la tasa comercial de un titulo con tasa real 1%, inflacion 4%, riesgo de credito 2%, riesgo de liquidez 1% y prima por vencimiento 0,5%, todas E.A.?",
+    "opciones": {
+      "A": "8,75% E.A.",
+      "B": "8,50% E.A.",
+      "C": "4,00% E.A.",
+      "D": "6,08% E.A."
+    },
+    "respuesta": "A",
+    "explicacion": "ic = 1,01 x 1,04 x 1,02 x 1,01 x 1,005 - 1 = 8,75% E.A. La suma simple de los componentes (8,50%) ignora que las tasas efectivas se combinan multiplicativamente."
+  },
+  {
+    "id": "MAT-G30",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Segun la guia AMV, por que se dice que todos los intereses se pagan de manera vencida?",
+    "opciones": {
+      "A": "Porque la ley prohibe cobrar intereses anticipados en Colombia",
+      "B": "Porque siempre hay que invertir primero y despues se reciben los rendimientos; la tasa anticipada es solo una forma comercial de expresar la tasa vencida",
+      "C": "Porque las tasas anticipadas son siempre mayores que las vencidas",
+      "D": "Porque las tasas anticipadas solo existen para creditos hipotecarios"
+    },
+    "respuesta": "B",
+    "explicacion": "En todos los casos hay que invertir primero y despues se reciben los rendimientos; la tasa anticipada es solo una manera comercial de expresar la tasa vencida, comun en operaciones de redescuento y factoring. Por eso, para capitalizar una tasa anticipada primero se convierte a vencida con iv = ia/(1-ia)."
+  },
+  {
+    "id": "MAT-G31",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Una compania de factoring quiere ganar el 3% trimestre vencido (T.V.) en el descuento de facturas a 90 dias. Que tasa trimestre anticipado (T.A.) debe cotizar?",
+    "opciones": {
+      "A": "2,9126% T.A.",
+      "B": "3,0000% T.A.",
+      "C": "3,0928% T.A.",
+      "D": "2,9700% T.A."
+    },
+    "respuesta": "A",
+    "explicacion": "Se usa ia = iv/(1+iv) = 0,03/1,03 = 2,9126% T.A. La formula iv = ia/(1-ia) hace la conversion inversa (de anticipada a vencida) y daria 3,0928%. La tasa anticipada siempre es menor que su equivalente vencida."
+  },
+  {
+    "id": "MAT-G32",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Una empresa descuenta una factura de $30.000.000 a 30 dias al 1,5% mes anticipado (M.A.). Cuanto recibe hoy y cual es la tasa mes vencido real de la operacion?",
+    "opciones": {
+      "A": "$29.550.000; 1,5228% M.V.",
+      "B": "$29.556.650; 1,5000% M.V.",
+      "C": "$29.550.000; 1,5000% M.V.",
+      "D": "$30.000.000; 1,4778% M.V."
+    },
+    "respuesta": "A",
+    "explicacion": "Los intereses se descuentan por anticipado: 30.000.000 x 1,5% = 450.000, luego recibe $29.550.000. La tasa real vencida es 450.000/$29.550.000 = 0,015/(1-0,015) = 1,5228% M.V., mayor que la tasa anticipada pactada."
+  },
+  {
+    "id": "MAT-G33",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un fondo reporta una rentabilidad del 12% E.A. Cuales son la tasa semestre vencido (S.V.) y la tasa nominal anual semestre vencido (N.A.S.V.) equivalentes?",
+    "opciones": {
+      "A": "5,83% S.V. y 11,66% N.A.S.V.",
+      "B": "6,00% S.V. y 12,00% N.A.S.V.",
+      "C": "5,83% S.V. y 12,00% N.A.S.V.",
+      "D": "6,00% S.V. y 12,36% N.A.S.V."
+    },
+    "respuesta": "A",
+    "explicacion": "Periodica = (1+0,12)^(1/2) - 1 = 5,83% S.V.; nominal = 5,83% x 2 = 11,66% N.A.S.V. Dividir 12%/2 = 6% solo es valido cuando se parte de una tasa nominal, no de una efectiva."
+  },
+  {
+    "id": "MAT-G34",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Una inversion paga 2,5% semestre vencido (S.V.) y el inversionista reinvierte los intereses durante 3 semestres. Cual es la tasa efectiva acumulada para los 3 semestres?",
+    "opciones": {
+      "A": "7,69%",
+      "B": "7,50%",
+      "C": "5,06%",
+      "D": "15,97%"
+    },
+    "respuesta": "A",
+    "explicacion": "Con reinversion de intereses se aplica i_efectiva = (1+i_periodica)^n - 1 = (1,025)^3 - 1 = 7,69% para el periodo de 3 semestres. 7,50% (2,5% x 3) corresponderia a interes simple, sin reinversion."
+  },
+  {
+    "id": "MAT-G35",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "Un inversionista coloca $10.000.000 al 0,8% mes vencido durante 12 meses y RETIRA cada mes los intereses (no los reinvierte). Cuanto recibe en total por intereses en el ano?",
+    "opciones": {
+      "A": "$960.000",
+      "B": "$1.003.387",
+      "C": "$80.000",
+      "D": "$11.003.387"
+    },
+    "respuesta": "A",
+    "explicacion": "Al retirar los intereses cada mes no hay capitalizacion: es interes simple. Interes mensual = 10.000.000 x 0,8% = 80.000; en 12 meses = $960.000. $1.003.387 seria el interes compuesto, si se reinvirtieran los intereses."
+  },
+  {
+    "id": "MAT-G36",
+    "materia": "MatematicasFinancieras",
+    "pregunta": "A un CDT le faltan 200 dias para vencer y al vencimiento pagara el 105,50% de su valor nominal (capital mas intereses). Si en el mercado secundario se negocia a una tasa del 9% E.A. (base 365), cual es su precio de compra como porcentaje del nominal?",
+    "opciones": {
+      "A": "100,6340%",
+      "B": "100,5418%",
+      "C": "96,7890%",
+      "D": "95,3877%"
+    },
+    "respuesta": "A",
+    "explicacion": "Precio = VF/(1+i)^(dias/365) = 105,50/1,09^(200/365) = 100,6340%. Descontar el 100% en lugar del valor que realmente se recibira (105,50%) omite los intereses del CDT."
+  }
+]

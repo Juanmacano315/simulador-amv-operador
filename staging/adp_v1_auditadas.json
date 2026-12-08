@@ -1,0 +1,379 @@
+[
+  {
+    "id": "ADP-01",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un activo tiene beta=1,2, Rf=6% y E(Rm)=12%. Si su retorno esperado observado en el mercado es 15%, segun la SML este activo esta:",
+    "opciones": {
+      "A": "Sobrevalorado, se recomienda vender",
+      "B": "Subvalorado, se recomienda comprar",
+      "C": "Correctamente valorado",
+      "D": "No se puede determinar sin la desviacion estandar"
+    },
+    "respuesta": "B",
+    "explicacion": "CAPM: E(Ri)=6%+1,2*(12%-6%)=13,2%. Como el retorno observado (15%) esta por ENCIMA de la SML (13,2%), el activo ofrece mas retorno del que su riesgo sistematico justifica: esta subvalorado y se espera que su precio suba."
+  },
+  {
+    "id": "ADP-02",
+    "materia": "AdminPortafolios",
+    "pregunta": "Dos portafolios A y B rinden 14% en el mismo periodo, con beta_A=0,8 y beta_B=1,5. La prima de riesgo de mercado es positiva. Si el alfa de Jensen se mide como el exceso de retorno sobre el retorno exigido por el CAPM, que se puede afirmar?",
+    "opciones": {
+      "A": "Es igual para ambos porque los dos rinden lo mismo",
+      "B": "El alfa de Jensen de A sera mayor que el de B",
+      "C": "El alfa de Jensen de B sera mayor que el de A",
+      "D": "No se puede comparar sin conocer la tasa libre de riesgo"
+    },
+    "respuesta": "B",
+    "explicacion": "Retorno exigido por CAPM = Rf + beta x prima. Con prima positiva, el portafolio de menor beta (A) tiene menor retorno exigido; como ambos rinden 14%, el exceso sobre ese retorno exigido es mayor para A, sin importar el nivel de Rf. Ojo: la guia AMV tambien llama 'alfa' (y en su formula 14, 'alfa de Jensen') al exceso simple sobre el benchmark (Rp - Rb); cuando el enunciado habla del retorno exigido por el CAPM, se usa la version ajustada por beta."
+  },
+  {
+    "id": "ADP-03",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un inversionista se niega a vender una accion que ha perdido valor, esperando 'recuperar la perdida' antes de venderla, aunque los fundamentales hayan cambiado. Este es un ejemplo de:",
+    "opciones": {
+      "A": "Anclaje",
+      "B": "Aversion a la perdida",
+      "C": "Efecto manada",
+      "D": "Sesgo de disponibilidad"
+    },
+    "respuesta": "B",
+    "explicacion": "La aversion a la perdida lleva a mantener posiciones perdedoras mas tiempo del racionalmente justificado, con tal de evitar materializar la perdida."
+  },
+  {
+    "id": "ADP-04",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un analista sigue comprando una accion popular en redes sociales solo porque otros inversionistas la estan comprando masivamente, sin evaluar sus fundamentales. Este es un ejemplo de:",
+    "opciones": {
+      "A": "Contabilidad mental",
+      "B": "Efecto manada",
+      "C": "Sesgo de confirmacion",
+      "D": "Representatividad"
+    },
+    "respuesta": "B",
+    "explicacion": "El efecto manada (herding) consiste en seguir el comportamiento mayoritario del mercado sin un analisis propio independiente."
+  },
+  {
+    "id": "ADP-05",
+    "materia": "AdminPortafolios",
+    "pregunta": "En el analisis de atribucion de desempeno (performance attribution) frente al benchmark, si un gestor sobrepondera una clase de activo que tuvo mejor desempeno que el benchmark total, que efecto captura esta decision?",
+    "opciones": {
+      "A": "Efecto de seleccion de valores",
+      "B": "Efecto de interaccion",
+      "C": "Efecto de asignacion de activos",
+      "D": "Efecto de mercado"
+    },
+    "respuesta": "C",
+    "explicacion": "El efecto de asignacion de activos mide el impacto de sobreponderar o infraponderar una clase de activo frente al benchmark."
+  },
+  {
+    "id": "ADP-06",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun el ejemplo numerico desarrollado en la guia AMV de Administracion de Portafolios, el efecto de seleccion de valores (security selection) de un activo especifico se calcula como:",
+    "opciones": {
+      "A": "wb x (Rp - Rb)",
+      "B": "(wp - wb) x (R del activo - Retorno total del benchmark)",
+      "C": "wp x Rp",
+      "D": "Rp - Rb (sin ponderar por ningun peso)"
+    },
+    "respuesta": "B",
+    "explicacion": "La guia AMV pondera la diferencia de pesos (portafolio menos benchmark) para ese activo especifico, multiplicada por la diferencia entre el retorno real de ese activo y el retorno TOTAL del benchmark. Nota: el modelo academico clasico de Brinson-Hood-Beebower usa wb x (Rp-Rb) a nivel de sector; la formula de esta pregunta es la que efectivamente desarrolla la guia AMV con ejemplo numerico."
+  },
+  {
+    "id": "ADP-07",
+    "materia": "AdminPortafolios",
+    "pregunta": "Dos activos A y B tienen correlacion rho=-1. Que se puede afirmar sobre el riesgo del portafolio combinado?",
+    "opciones": {
+      "A": "Nunca puede ser menor que el activo de menor riesgo individual",
+      "B": "Es posible construir una combinacion con riesgo igual a cero",
+      "C": "El riesgo del portafolio siempre sera el promedio ponderado",
+      "D": "No hay beneficio de diversificacion"
+    },
+    "respuesta": "B",
+    "explicacion": "Con correlacion perfecta negativa (-1), existe una combinacion de pesos que elimina completamente el riesgo del portafolio (sigma_p=0)."
+  },
+  {
+    "id": "ADP-08",
+    "materia": "AdminPortafolios",
+    "pregunta": "Si dos activos tienen correlacion rho=1, la desviacion estandar del portafolio combinado es:",
+    "opciones": {
+      "A": "Siempre menor que el promedio ponderado de las desviaciones individuales",
+      "B": "Igual al promedio ponderado simple de las desviaciones individuales",
+      "C": "Igual a cero",
+      "D": "Mayor que la suma de las desviaciones individuales"
+    },
+    "respuesta": "B",
+    "explicacion": "Con correlacion perfecta positiva (rho=1) no hay beneficio de diversificacion: el riesgo del portafolio es exactamente el promedio ponderado de los riesgos individuales."
+  },
+  {
+    "id": "ADP-09",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un inversionista mantiene su portafolio exactamente igual desde hace anos, evitando rebalancearlo aunque su situacion y los mercados hayan cambiado, simplemente porque 'siempre lo ha tenido asi'. Segun la guia AMV de Administracion de Portafolios, este es un ejemplo de:",
+    "opciones": {
+      "A": "Sesgo de status quo",
+      "B": "Sesgo de confirmacion",
+      "C": "Representatividad",
+      "D": "Conservatismo"
+    },
+    "respuesta": "A",
+    "explicacion": "El sesgo de status quo (Samuelson y Zeckhauser, 1988) es un sesgo emocional que lleva a preferir mantener las cosas como estan en lugar de rebalancear, generando portafolios inapropiados para el entorno actual."
+  },
+  {
+    "id": "ADP-10",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un activo se ubica por debajo de la SML. Que implica esto sobre su relacion riesgo-retorno?",
+    "opciones": {
+      "A": "Ofrece mas retorno del que su riesgo sistematico justifica",
+      "B": "Ofrece menos retorno del que su riesgo sistematico justifica",
+      "C": "Su beta es igual a 1",
+      "D": "Esta en equilibrio de mercado"
+    },
+    "respuesta": "B",
+    "explicacion": "Un activo por debajo de la SML rinde menos de lo que su beta exigiria segun el CAPM: esta sobrevalorado y se espera que su precio baje."
+  },
+  {
+    "id": "ADP-11",
+    "materia": "AdminPortafolios",
+    "pregunta": "Que es, en esencia, la administracion de portafolios?",
+    "opciones": {
+      "A": "El proceso de maximizar exclusivamente la rentabilidad sin considerar el riesgo",
+      "B": "El proceso de combinar activos en un portafolio ajustado a las preferencias y necesidades del inversionista, monitorearlo y evaluar su desempeno",
+      "C": "Unicamente la seleccion de acciones individuales",
+      "D": "El calculo del valor en riesgo de un solo activo"
+    },
+    "respuesta": "B",
+    "explicacion": "La guia AMV, citando a Bodie et al. (2018), define la administracion de portafolios como el proceso de combinar activos en un portafolio ajustado a las preferencias y necesidades del inversionista, monitorearlo y evaluar su desempeno."
+  },
+  {
+    "id": "ADP-12",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual es el orden correcto, en general, del proceso de construccion de un portafolio de inversion?",
+    "opciones": {
+      "A": "Security selection, asset allocation, conocimiento del cliente, seguimiento",
+      "B": "Conocimiento del cliente y definicion de objetivos (IPS), asset allocation, security selection, asignacion tactica, seguimiento",
+      "C": "Asignacion tactica, seguimiento, conocimiento del cliente, asset allocation",
+      "D": "Seguimiento, security selection, asset allocation, conocimiento del cliente"
+    },
+    "respuesta": "B",
+    "explicacion": "El proceso inicia conociendo al cliente y definiendo su politica de inversion (IPS), luego se decide en que mercados invertir (asset allocation), que activos especificos (security selection), ajustes de corto plazo (asignacion tactica) y finalmente el seguimiento continuo."
+  },
+  {
+    "id": "ADP-13",
+    "materia": "AdminPortafolios",
+    "pregunta": "Que permiten, en general, las medidas de desempeno ajustadas por riesgo de un portafolio (como Sharpe o Treynor)?",
+    "opciones": {
+      "A": "Determinar el valor nominal de los activos del portafolio",
+      "B": "Comparar los rendimientos que ha tenido un portafolio frente a otros, teniendo en cuenta el riesgo asumido para lograrlos",
+      "C": "Calcular unicamente la rentabilidad bruta sin ajuste alguno",
+      "D": "Eliminar el riesgo especifico del portafolio"
+    },
+    "respuesta": "B",
+    "explicacion": "Las medidas de desempeno ajustadas por riesgo permiten comparar portafolios de forma justa, considerando cuanto riesgo se asumio para obtener el retorno."
+  },
+  {
+    "id": "ADP-14",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual es la diferencia principal entre el indice de Sharpe y la razon de Treynor como medidas de desempeno ajustadas por riesgo?",
+    "opciones": {
+      "A": "Son exactamente el mismo indicador con nombres distintos",
+      "B": "El Sharpe divide el exceso de retorno entre la desviacion estandar (riesgo TOTAL); Treynor lo divide entre la beta (riesgo SISTEMATICO unicamente)",
+      "C": "Treynor no requiere una tasa libre de riesgo y Sharpe si",
+      "D": "El Sharpe solo aplica a portafolios diversificados y Treynor a activos individuales"
+    },
+    "respuesta": "B",
+    "explicacion": "Sharpe = (Rp-Rf)/sigma_p, penaliza el riesgo total del portafolio. Treynor = (Rp-Rf)/beta_p, penaliza solo el riesgo sistematico (no diversificable). Treynor es mas apropiado para portafolios ya bien diversificados, donde el riesgo no sistematico es irrelevante."
+  },
+  {
+    "id": "ADP-15",
+    "materia": "AdminPortafolios",
+    "pregunta": "El information ratio de un portafolio se calcula, en esencia, como:",
+    "opciones": {
+      "A": "El alfa activo del portafolio dividido entre el tracking error frente al benchmark",
+      "B": "El retorno total del portafolio dividido entre su desviacion estandar",
+      "C": "La beta del portafolio dividida entre la tasa libre de riesgo",
+      "D": "El VaR del portafolio dividido entre su duracion"
+    },
+    "respuesta": "A",
+    "explicacion": "El information ratio mide el exceso de retorno activo (alfa) por unidad de riesgo activo (tracking error) frente al benchmark, evaluando la habilidad del gestor."
+  },
+  {
+    "id": "ADP-B01",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un activo tiene beta=1,4. La tasa libre de riesgo es 6% y la prima de riesgo de mercado es 6,5%. Si un analista espera que el activo rinda realmente 17%, segun la SML el activo esta:",
+    "opciones": {
+      "A": "Sobrevalorado (alfa negativo), vender",
+      "B": "Subvalorado (alfa positivo), comprar",
+      "C": "Correctamente valorado, alfa igual a cero",
+      "D": "No se puede determinar sin la desviacion estandar del activo"
+    },
+    "respuesta": "B",
+    "explicacion": "CAPM (retorno justo) = 6% + 1,4x6,5% = 15,1%. Como el retorno esperado (17%) esta por encima de ese nivel, el alfa es +1,9%: el activo esta subvalorado y conviene comprar."
+  },
+  {
+    "id": "ADP-B02",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un portafolio rinde 20%, su benchmark rinde 14%, la tasa libre de riesgo es 5,5%, el beta del portafolio es 1,6 y la prima de riesgo de mercado es 6,8%. Si el alfa de Jensen se calcula como el exceso del retorno del portafolio sobre el retorno exigido por el CAPM, cual es su valor?",
+    "opciones": {
+      "A": "6,00% (igual al alfa simple)",
+      "B": "3,62%",
+      "C": "14,50%",
+      "D": "20,00%"
+    },
+    "respuesta": "B",
+    "explicacion": "Alfa simple = 20%-14% = 6%. CAPM justo = 5,5%+1,6x6,8% = 16,38%. Alfa de Jensen = 20%-16,38% = 3,62%. La diferencia con el alfa simple (6%) se explica porque el portafolio tomo mas riesgo sistematico (beta 1,6) que el mercado. Ojo: la guia AMV tambien llama 'alfa' (y en su formula 14, 'alfa de Jensen') al exceso simple sobre el benchmark (Rp - Rb); cuando el enunciado habla del retorno exigido por el CAPM, se usa la version ajustada por beta."
+  },
+  {
+    "id": "ADP-B03",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un portafolio tiene retorno de 19%, su benchmark rinde 15%, desviacion estandar de 11%, tasa libre de riesgo de 5,8%, beta de 1,3 y tracking error de 3%. Cual es su Information Ratio?",
+    "opciones": {
+      "A": "0,36x",
+      "B": "1,20x",
+      "C": "1,33x",
+      "D": "4,00x"
+    },
+    "respuesta": "C",
+    "explicacion": "Alfa = 19%-15% = 4%. Information ratio = Alfa/Tracking error = 4%/3% = 1,33x. Un information ratio superior a 1 se considera sobresaliente segun la guia."
+  },
+  {
+    "id": "ADP-B04",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un portafolio tiene un retorno de 19%, una desviacion estandar de 11% y un beta de 1,3. La tasa libre de riesgo es 5,8%. Cual es su indice de Sharpe?",
+    "opciones": {
+      "A": "0,36x",
+      "B": "1,20x",
+      "C": "1,73x",
+      "D": "10,15%"
+    },
+    "respuesta": "B",
+    "explicacion": "Sharpe = (Rp - Rf) / sigma_p = (19% - 5,8%) / 11% = 1,20x. El 10,15% corresponde a la razon de Treynor ((19% - 5,8%) / 1,3), que divide por el beta y no por la desviacion estandar."
+  },
+  {
+    "id": "ADP-B05",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un benchmark esta compuesto 40% renta fija (retorno 9%) y 60% renta variable (retorno 16%). El portafolio gestionado sobrepondera renta fija a 55% e infrapondera renta variable a 45%. Cual es el efecto de asignacion de activos (asset allocation) total?",
+    "opciones": {
+      "A": "+1,05%",
+      "B": "-1,05%",
+      "C": "0,00%",
+      "D": "+2,10%"
+    },
+    "respuesta": "B",
+    "explicacion": "Retorno del benchmark = 0,4x9%+0,6x16% = 13,2%. Efecto RF = (55%-40%)x(9%-13,2%) = -0,63%. Efecto RV = (45%-60%)x(16%-13,2%) = -0,42%. Total = -1,05%. El gestor sobreponderó el activo que rindió MENOS e infraponderó el que rindió MÁS: ambas decisiones destruyeron valor."
+  },
+  {
+    "id": "ADP-B06",
+    "materia": "AdminPortafolios",
+    "pregunta": "Dentro de un fondo de acciones, la Compania A pesa 20% en el indice de referencia y 28% en el fondo (sobreponderada). La Compania A rindio 22% y el indice de referencia rindio 14% en total. Segun la metodologia de la guia AMV, cual es el efecto de seleccion de valores (security selection) de esta decision?",
+    "opciones": {
+      "A": "+0,64%",
+      "B": "-0,64%",
+      "C": "+1,76%",
+      "D": "0,00%"
+    },
+    "respuesta": "A",
+    "explicacion": "Alpha security = (Peso en el portafolio - Peso en el benchmark) x (Rendimiento del activo - Rendimiento total del benchmark) = (28% - 20%) x (22% - 14%) = 8% x 8% = +0,64%. Sobreponderar un activo que rindio mas que el benchmark genera alfa positivo."
+  },
+  {
+    "id": "ADP-B07",
+    "materia": "AdminPortafolios",
+    "pregunta": "Dos activos tienen volatilidades de 10% y 20% respectivamente, con pesos iguales (50%/50%) en el portafolio. Si la correlacion entre ellos es 0 (cero), cual es aproximadamente la volatilidad del portafolio?",
+    "opciones": {
+      "A": "15,0% (promedio ponderado simple)",
+      "B": "11,2%",
+      "C": "5,0%",
+      "D": "0,0%"
+    },
+    "respuesta": "B",
+    "explicacion": "Con correlacion 0, Var(Rp) = 0,5²x10%² + 0,5²x20%² = 1,25%, y sigma_p = raiz(1,25%) = 11,2%. Esto es MENOR que el promedio ponderado simple (15%), confirmando que cualquier correlacion menor a 1 ya genera beneficio de diversificacion."
+  },
+  {
+    "id": "ADP-B08",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual es la diferencia principal entre la Capital Market Line (CML) y la Security Market Line (SML)?",
+    "opciones": {
+      "A": "Son exactamente la misma linea con distinto nombre",
+      "B": "La CML usa el riesgo TOTAL (desviacion estandar) en su eje X y solo aplica a portafolios bien diversificados; la SML usa solo el riesgo SISTEMATICO (beta) y aplica tambien a activos individuales",
+      "C": "La SML solo aplica a bonos y la CML solo a acciones",
+      "D": "La CML es de corto plazo y la SML es de largo plazo"
+    },
+    "respuesta": "B",
+    "explicacion": "La CML grafica portafolios eficientes usando desviacion estandar (riesgo total), valida solo para portafolios diversificados. La SML usa beta (riesgo sistematico) y aplica a cualquier activo individual o portafolio, este o no diversificado."
+  },
+  {
+    "id": "ADP-B09",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual es la diferencia entre 'capacidad de riesgo' y 'tolerancia al riesgo' de un inversionista, segun la guia AMV?",
+    "opciones": {
+      "A": "Son sinonimos y se usan indistintamente",
+      "B": "La capacidad de riesgo es la factibilidad OBJETIVA de asumir riesgo (horizonte, liquidez, ingresos); la tolerancia al riesgo es la voluntad SUBJETIVA/emocional de asumirlo",
+      "C": "La tolerancia al riesgo es siempre mayor que la capacidad de riesgo",
+      "D": "Solo los inversionistas institucionales tienen capacidad de riesgo"
+    },
+    "respuesta": "B",
+    "explicacion": "La capacidad de riesgo depende de factores objetivos (horizonte, liquidez, ingresos, impuestos) y es relativamente inmune a distorsion psicologica; la tolerancia al riesgo es la disposicion emocional/subjetiva a asumirlo."
+  },
+  {
+    "id": "ADP-B10",
+    "materia": "AdminPortafolios",
+    "pregunta": "Para un fondo de pensiones o un banco, por que se prefiere el enfoque de Asset Liability Management (ALM) sobre el enfoque Asset Only en la administracion de su portafolio?",
+    "opciones": {
+      "A": "Porque ALM ignora completamente los pasivos futuros de la entidad",
+      "B": "Porque en ALM el riesgo relevante no es la desviacion estandar del portafolio, sino la incapacidad de cubrir el pasivo futuro (ej. las obligaciones pensionales)",
+      "C": "Porque Asset Only siempre genera mayor retorno que ALM",
+      "D": "Porque ALM no requiere optimizacion media-varianza"
+    },
+    "respuesta": "B",
+    "explicacion": "ALM considera explicitamente el pasivo futuro de la entidad (ej. obligaciones pensionales); el riesgo relevante es no poder cubrir ese pasivo, no simplemente la volatilidad del portafolio como en el enfoque Asset Only."
+  },
+  {
+    "id": "ADP-B11",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la Hipotesis de Mercados Eficientes (EMH) de Eugene Fama, si un mercado es eficiente en su forma SEMIFUERTE, que implica esto para un inversionista?",
+    "opciones": {
+      "A": "El analisis tecnico basado en precios historicos SI puede generar ganancias sistematicas",
+      "B": "Ni el analisis tecnico ni el analisis fundamental (basado en informacion publica) pueden generar ganancias sistematicas por encima del mercado",
+      "C": "Solo el uso de informacion privilegiada esta descontado en el precio",
+      "D": "El mercado nunca refleja ninguna informacion en los precios"
+    },
+    "respuesta": "B",
+    "explicacion": "En la forma semifuerte, toda la informacion publica (estados financieros, noticias) ya esta reflejada en los precios, por lo que ni el analisis tecnico ni el fundamental permiten superar sistematicamente al mercado (solo la informacion privilegiada, en la forma fuerte, quedaria excluida)."
+  },
+  {
+    "id": "ADP-D01",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual de las siguientes NO es un supuesto del modelo CAPM (Capital Asset Pricing Model)?",
+    "opciones": {
+      "A": "No existen costos de transaccion",
+      "B": "Los inversionistas tienen expectativas homogeneas sobre los retornos y riesgos de los activos",
+      "C": "Los inversionistas tienen horizontes de planeacion de multiples periodos, distintos entre si",
+      "D": "Todos los inversionistas buscan maximizar su rendimiento minimizando el riesgo"
+    },
+    "respuesta": "C",
+    "explicacion": "La guia AMV (Bodie et al., 2018) enumera como supuestos del CAPM: inversionistas racionales que optimizan en media-varianza, un horizonte de planeacion COMUN de un (1) periodo, expectativas homogeneas, activos transados abiertamente, prestamo y endeudamiento a una tasa libre de riesgo comun, y ausencia de impuestos y costos de transaccion. Horizontes de multiples periodos distintos entre inversionistas contradicen el supuesto de horizonte comun de un periodo."
+  },
+  {
+    "id": "ADP-D02",
+    "materia": "AdminPortafolios",
+    "pregunta": "Si el nivel de confianza utilizado para calcular el VaR de un portafolio disminuye (por ejemplo, de 99% a 95%), que ocurre con el valor del VaR estimado, manteniendo todo lo demas constante?",
+    "opciones": {
+      "A": "El VaR aumenta, pues se exige mayor certeza",
+      "B": "El VaR disminuye, pues se esta exigiendo un nivel de proteccion/certeza menor sobre la perdida maxima esperada",
+      "C": "El VaR no se ve afectado por el nivel de confianza",
+      "D": "El VaR se vuelve negativo"
+    },
+    "respuesta": "B",
+    "explicacion": "Existe una relacion directa entre el nivel de confianza y el VaR: a menor nivel de confianza exigido, menor es el VaR estimado (se esta pidiendo menos certeza sobre no superar esa perdida); a mayor nivel de confianza, mayor el VaR."
+  },
+  {
+    "id": "ADP-D04",
+    "materia": "AdminPortafolios",
+    "pregunta": "El riesgo no sistematico (o riesgo especifico) de un activo se caracteriza porque:",
+    "opciones": {
+      "A": "Afecta a todos los activos del mercado por igual y no puede eliminarse mediante diversificacion",
+      "B": "Es inherente a la empresa emisora especifica y puede eliminarse (o reducirse sustancialmente) mediante diversificacion",
+      "C": "Es identico en magnitud al riesgo sistemico para cualquier activo",
+      "D": "Solo aplica a los titulos de renta fija, nunca a las acciones"
+    },
+    "respuesta": "B",
+    "explicacion": "El riesgo no sistematico es propio de cada emisor/empresa (por ejemplo, riesgos operativos o de gestion especificos) y puede reducirse o eliminarse mediante una adecuada diversificacion del portafolio; el riesgo sistematico, en cambio, afecta a todo el mercado y no es diversificable."
+  }
+]

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/results_history.json
+data/question_stats.json
+generate_questions.py.bak
+staging_new_questions/
+.streamlit/secrets.toml

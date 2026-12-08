@@ -1,0 +1,633 @@
+{
+  "_nota": "Correcciones de la auditoria contra las guias AMV de Operador (carpeta GUIAS). build_bank.py las aplica sobre el banco de AF sin modificarlo. 'modificar' reemplaza solo los campos indicados; 'excluir' saca la pregunta del banco de Operador; 'revisar' no cambia nada, solo deja constancia para decision del usuario.",
+  "modificar": {
+    "REG-05": {
+      "motivo": "Las cuatro opciones eran verdaderas segun la guia (seccion 10.1): no habia afirmacion falsa. Se reescribe la opcion B para que sea la falsa.",
+      "opciones": {
+        "A": "Debe ser designado por la asamblea general de accionistas de la entidad",
+        "B": "Ejerce sus funciones subordinado a las instrucciones de la administracion de la entidad que lo designa",
+        "C": "Atiende quejas de los consumidores financieros frente a la entidad vigilada",
+        "D": "Su gestion es gratuita para el consumidor financiero"
+      },
+      "respuesta": "B",
+      "explicacion": "Segun la guia de Regulacion (seccion 10.1, Decreto 2281 de 2010), la Defensoria del consumidor financiero debe ejercer sus funciones con autonomia e independencia, y el Defensor debe ser una persona natural independiente de la entidad y de su administracion. Las demas afirmaciones son ciertas: lo designa la asamblea general de accionistas, conoce y resuelve las quejas de los consumidores, y lo hace de manera gratuita."
+    },
+    "REG-C01": {
+      "motivo": "La version anterior afirmaba que el Defensor mantiene una relacion de dependencia con la entidad, lo cual contradice la guia (seccion 10.1).",
+      "pregunta": "Segun la guia de Regulacion, cual de los siguientes es un requisito de independencia para ser designado Defensor del Consumidor Financiero de una entidad vigilada?",
+      "opciones": {
+        "A": "Ser empleado de planta de la entidad para conocer bien sus productos",
+        "B": "No haber sido director, empleado o contratista de la entidad, su matriz o subordinadas durante el ano anterior a su designacion",
+        "C": "Ser designado y removido libremente por el representante legal de la entidad",
+        "D": "Ser accionista de la entidad con al menos el 5% de su capital"
+      },
+      "respuesta": "B",
+      "explicacion": "El Defensor debe ser una persona natural independiente de la entidad y de su administracion: no puede desempenar funciones distintas a las de su cargo y no puede haber sido, en el ano anterior, director, empleado o contratista de la entidad, su matriz o subordinadas. Lo designa la asamblea general de accionistas (no el representante legal) por periodos de 2 anos prorrogables (guia de Regulacion, seccion 10.1)."
+    },
+    "REG-D03": {
+      "motivo": "La guia (seccion 7.4.3) lista 13 conglomerados y a ellos adiciona el Bicentenario: son 14, no 13 'incluido el Bicentenario'.",
+      "opciones": {
+        "A": "8 conglomerados; el Bicentenario agrupa 5 entidades",
+        "B": "14 conglomerados (13 de la lista de la SFC mas el Bicentenario); el Bicentenario agrupa 14 entidades",
+        "C": "20 conglomerados; el Bicentenario agrupa 30 entidades",
+        "D": "Solo existe 1 conglomerado financiero reconocido, el Bicentenario"
+      },
+      "respuesta": "B",
+      "explicacion": "La guia de Regulacion (seccion 7.4.3) presenta la lista de la SFC con 13 conglomerados (Sura-Bancolombia, Aval, Bolivar, BBVA, Fundacion Social, Coomeva, Scotiabank, Itau, BNP Paribas, BTG Pactual, GNB Sudameris, Credicorp Capital y Skandia), a la cual se adiciona el Conglomerado Bicentenario, creado por el Decreto 2111 de 2019 y conformado por 14 entidades (bancas de primer y segundo piso, aseguradoras, fiduciarias y fondos de garantias)."
+    },
+    "REG-B07": {
+      "motivo": "La guia no menciona X-STREAM; solo nombra el MEC y el SEN como principales sistemas transaccionales del mercado organizado (seccion 1.6.1).",
+      "pregunta": "Segun la guia de Regulacion, cuales son los principales sistemas transaccionales del mercado organizado en Colombia?",
+      "opciones": {
+        "A": "El MEC y el SEN",
+        "B": "Deceval y el DCV",
+        "C": "El RNVE y el RNAMV",
+        "D": "La CRCC y Derivex"
+      },
+      "respuesta": "A",
+      "explicacion": "Los mercados organizados son multilaterales, ciegos y con revelacion oportuna de las operaciones; segun la guia, sus principales sistemas transaccionales son el MEC y el SEN (seccion 1.6.1). Deceval y el DCV son depositos centralizados de valores, el RNVE y el RNAMV son registros del SIMEV, y la CRCC es una camara de riesgo central de contraparte."
+    },
+    "REG-11": {
+      "motivo": "La expresion 'administrador de valores' no corresponde a la guia; el concepto es el de administrador del articulo 22 de la Ley 222 de 1995 (seccion 9.1).",
+      "pregunta": "Segun la guia de Regulacion (articulo 22 de la Ley 222 de 1995 y normas especiales), quien NO se considera administrador?",
+      "explicacion": "Son administradores el representante legal, el liquidador, el factor, los miembros de junta o consejo directivo y quien ejerza esas funciones segun los estatutos. Tambien lo son los miembros de los comites de inversiones de los FIC, de los comites de inversion y riesgo de las AFP, y el gerente de los fondos de capital privado y su suplente. Un gerente de riesgos de un FCP no esta en esa lista (guia de Regulacion, seccion 9.1)."
+    },
+    "REG-B04": {
+      "motivo": "La opcion correcta decia que el DCV custodia 'exclusivamente deuda publica'; la guia (seccion 5.2.5) es mas precisa.",
+      "opciones": {
+        "A": "Son exactamente la misma entidad",
+        "B": "El DCV, administrado por el Banco de la Republica, recibe en deposito los titulos que emite, garantiza o administra el propio Banco (como los TES) y valores de inversiones forzosas; DECEVAL es un deposito privado autorizado por la SFC para los demas valores",
+        "C": "DECEVAL solo opera para el Gobierno Nacional",
+        "D": "El DCV es privado y DECEVAL es estatal"
+      },
+      "respuesta": "B",
+      "explicacion": "El Banco de la Republica administra el Deposito Central de Valores (DCV), que recibe en deposito y administracion los titulos que emita, garantice o administre el propio Banco y los valores distintos de acciones que constituyan inversiones forzosas o sustitutivas. Los demas depositos centralizados, como DECEVAL, solo pueden ser administrados por sociedades autorizadas por la SFC y constituidas exclusivamente con ese fin (guia de Regulacion, seccion 5.2.5)."
+    },
+    "REG-MILE03": {
+      "motivo": "La explicacion decia que los CDT no son valores; la guia los lista como valores. El fundamento correcto es la exclusion expresa de la seccion 11.2.1.",
+      "explicacion": "Deben inscribirse en el RNPMV, entre otras, las personas naturales que promuevan o promocionen operaciones de intermediacion, lo que incluye la promocion de FIC (guia de Regulacion, tabla 10). En cambio, la guia excluye expresamente a los asesores comerciales que promuevan la compra y venta de CDT o CDAT, al igual que a los corresponsales no bancarios y no bursatiles (seccion 11.2.1)."
+    },
+    "FIC-MILC06": {
+      "motivo": "La opcion A tambien era un requisito de la guia (seccion 4.2: incluir la denominacion de la administradora indicando que es vigilada por la SFC y el gestor externo), por lo que la pregunta tenia dos respuestas correctas.",
+      "opciones": {
+        "A": "incluir proyecciones sobre la rentabilidad futura del fondo para orientar al inversionista",
+        "B": "suministrar informacion veraz, exacta, verificable, actualizada, completa y entendible",
+        "C": "presentar la informacion financiera en tasas nominales mensuales",
+        "D": "ser previamente autorizadas por la Superintendencia Financiera de Colombia"
+      },
+      "respuesta": "B",
+      "explicacion": "Toda informacion promocional de un FIC debe ser veraz, verificable, actualizada, exacta, entendible, completa y respetuosa de la buena fe y la libre competencia; ademas debe identificar a la sociedad administradora como entidad vigilada por la SFC y al gestor externo si existe, y presentar la informacion financiera en tasas efectivas anuales. Hacer pronosticos sobre el comportamiento futuro del FIC esta prohibido, y la guia no exige autorizacion previa de la SFC para cada campana (guia de FIC, seccion 4.2)."
+    },
+    "FIC-11": {
+      "motivo": "El enunciado generalizaba que todos los FIC son universales; segun la guia, solo los FIC clasificados como simples pueden categorizarse como universales (seccion 4.5).",
+      "pregunta": "Un FIC clasificado como producto universal es aquel que:"
+    },
+    "FIC-08": {
+      "motivo": "La opcion correcta omitia la junta directiva y el gerente, que la guia tambien lista como organos del FIC (seccion 2.2).",
+      "opciones": {
+        "A": "Unicamente la junta directiva y el gerente de la sociedad administradora",
+        "B": "Junta directiva, gerente, comite de inversiones, revisor fiscal y asamblea de inversionistas",
+        "C": "Solo la sociedad administradora",
+        "D": "La Superintendencia Financiera y AMV"
+      },
+      "respuesta": "B",
+      "explicacion": "El Decreto 2555 de 2010 (titulo V, libro I, parte III) define como organos de administracion de los FIC la junta directiva, el gerente, el comite de inversiones, el revisor fiscal y la asamblea de inversionistas (guia de FIC, seccion 2.2). La SFC y AMV son supervisores, no organos del fondo."
+    },
+    "FIC-12": {
+      "motivo": "Se agrega la conversion a UVB que trae la guia de Operador (seccion 1.1).",
+      "explicacion": "Los FIC deben tener un patrimonio minimo no inferior a 39.500 UVT (hoy 167.527,40 UVB, por la conversion ordenada por el articulo 313 de la Ley 2294 de 2023). La sociedad administradora tiene un (1) ano desde la entrada en operacion para reunirlo, prorrogable una sola vez hasta por seis (6) meses con aprobacion de la SFC (guia de FIC, seccion 1.1)."
+    },
+    "FIC-D03": {
+      "motivo": "La explicacion incluia una nota interna ajena a la guia.",
+      "explicacion": "El informe de rendicion de cuentas debe presentarse por lo menos cada seis (6) meses, con cortes a 30 de junio y 31 de diciembre, salvo que el reglamento disponga una periodicidad menor, y debe enviarse en un plazo maximo de quince (15) dias comunes desde la fecha de corte. Incluye el balance general y el estado de resultados del fondo (guia de FIC, seccion 4.3)."
+    },
+    "PEN-C01": {
+      "motivo": "La premisa era falsa: segun la tabla de asignacion por defecto (art. 2.6.11.1.5), una mujer de 46 anos que no elige ya tiene 0% en Mayor Riesgo y 100% en Moderado.",
+      "pregunta": "Una afiliada del RAIS de 40 anos que no ha elegido tipo de fondo tiene, por asignacion por defecto, sus recursos en el fondo de Mayor Riesgo. A medida que se acerque a la edad de pension, la regulacion exige que:",
+      "explicacion": "Las reglas de convergencia son obligatorias tanto para el afiliado como para la administradora: los saldos se van trasladando a fondos con menor exposicion al riesgo hasta culminar en el fondo conservador, segun una tabla por edad diferenciada entre mujeres y hombres (art. 2.6.11.1.6 del Decreto 2555 de 2010; guia de Pensiones, seccion 4.2). En la tabla de asignacion por defecto, una mujer menor de 42 anos esta 100% en Mayor Riesgo, y a partir de los 42 anos sus recursos empiezan a pasar al Moderado."
+    },
+    "PEN-MILB11": {
+      "motivo": "La explicacion decia que la AFP no puede financiar directamente pero si indirectamente. Segun la guia (seccion 3.6, art. 10 literal c del EOSF), la prohibicion cubre la financiacion directa e indirecta, y exceptua las acciones colocadas en forma primaria o en procesos de privatizacion.",
+      "opciones": {
+        "A": "Puede obtenerla de una AFP, de forma directa o indirecta, porque la prohibicion de financiar la adquisicion de acciones de instituciones financieras exceptua los procesos de privatizacion",
+        "B": "No podra obtenerla de una AFP en ningun caso",
+        "C": "Solo podra obtenerla de forma indirecta, a traves de un tercero que canalice los recursos de la AFP",
+        "D": "Solo podra obtenerla si las acciones son de la propia AFP"
+      },
+      "respuesta": "A",
+      "explicacion": "Segun el literal c del articulo 10 del EOSF (aplicable a las AFP por remision del articulo 213), la administradora no puede conceder financiacion directa o indirecta para que una persona adquiera acciones o boceas de la propia entidad o de cualquier institucion financiera o aseguradora, salvo que la adquisicion se refiera a acciones colocadas en forma primaria o se realice en un proceso de privatizacion (guia de Pensiones, seccion 3.6)."
+    },
+    "PEN-C03": {
+      "motivo": "La guia (seccion 8.7) liga la retencion del 35% al retiro de aportes voluntarios del FPO para fines distintos a una mayor pension o un retiro anticipado, no a un requisito de permanencia.",
+      "pregunta": "Un afiliado retira los aportes voluntarios que hizo en su Fondo de Pensiones Obligatorias para un fin distinto a obtener una mayor pension o un retiro anticipado. Segun la guia de Pensiones, ese retiro queda sometido a:",
+      "opciones": {
+        "A": "Ninguna retencion, pues las pensiones obligatorias siempre estan exentas",
+        "B": "Una retencion en la fuente del 35% sobre capital y rendimientos, y el retiro es renta gravable en el ano en que se realiza",
+        "C": "Una multa fija de 100 UVT sin importar el monto retirado",
+        "D": "El cierre definitivo de la cuenta de pension obligatoria del afiliado"
+      },
+      "respuesta": "B",
+      "explicacion": "Si los aportes voluntarios al FPO se retiran para fines diferentes a obtener una mayor pension o un retiro anticipado, se convierten en renta gravable en el ano del retiro y la administradora debe practicar retencion en la fuente del 35% sobre capital y rendimientos (articulo 55 del Estatuto Tributario; aplica a aportes desde 2013). Si se destinan a una mayor pension o retiro anticipado, tienen el tratamiento de las mesadas pensionales (guia de Pensiones, seccion 8.7)."
+    },
+    "PEN-C02": {
+      "motivo": "La guia (seccion 8.2) suma el limite del 30% con los aportes a cuentas AFC, no con los aportes obligatorios al sistema.",
+      "opciones": {
+        "A": "Hasta el 25% del ingreso laboral o tributario del ano, con un tope de 2.500 UVT",
+        "B": "Hasta una suma que, adicionada a los aportes a cuentas AFC, no exceda el 30% del ingreso laboral o tributario del ano, con un maximo de 3.800 UVT por ano",
+        "C": "Sin ningun limite, siempre que se mantengan los recursos minimo 20 anos",
+        "D": "Unicamente el 5% del ingreso, sin importar el monto"
+      },
+      "respuesta": "B",
+      "explicacion": "Los aportes voluntarios a FVP son renta exenta hasta una suma que, adicionada al valor de los aportes a cuentas AFC, no exceda el 30% del ingreso laboral o tributario del ano, con un maximo de 3.800 UVT por ano (guia de Pensiones, seccion 8.2). El 25% con tope de 2.500 UVT corresponde a los aportes voluntarios a fondos de pensiones obligatorias."
+    },
+    "PEN-F05": {
+      "motivo": "El enunciado afirmaba que el RPM solo tiene la modalidad de renta vitalicia; la guia dice que en el RPM existe una sola modalidad calculada segun el articulo 34 de la Ley 100, sin llamarla asi.",
+      "pregunta": "Cuales son las modalidades de pension previstas en el RAIS (a diferencia del RPM, que solo preve una modalidad)?",
+      "explicacion": "En el RAIS las pensiones de vejez, invalidez y sobrevivientes pueden adoptar, a eleccion del afiliado o de los beneficiarios: renta vitalicia inmediata (paga la aseguradora), retiro programado (paga la AFP con cargo a la cuenta individual y al bono pensional) y retiro programado con renta vitalicia diferida, ademas de las demas modalidades aprobadas por la SFC. El RPM solo preve una modalidad de pension, calculada segun el articulo 34 de la Ley 100 de 1993 (guia de Pensiones, secciones 2.2 y 2.4.2)."
+    },
+    "PEN-F06": {
+      "motivo": "La guia (seccion 2.4.3) dice que, si no hay beneficiarios, la pension se extingue porque no es heredable; no habla de que la aseguradora 'se apropie' de recursos.",
+      "opciones": {
+        "A": "Pasan a la masa sucesoral, igual que en el retiro programado",
+        "B": "La pension se extingue, pues en la renta vitalicia no es heredable",
+        "C": "Regresan automaticamente a la AFP de origen",
+        "D": "Pasan al Fondo de Solidaridad Pensional"
+      },
+      "respuesta": "B",
+      "explicacion": "En la renta vitalicia inmediata el afiliado contrata de forma irrevocable con una aseguradora una renta mensual hasta su fallecimiento y la sustitucion pensional a favor de sus beneficiarios. Si no hay beneficiarios, la pension se extingue, pues no es heredable (guia de Pensiones, seccion 2.4.3). En cambio, en el RAIS el saldo de la cuenta individual de quien muere sin beneficiarios hace parte de la masa sucesoral."
+    },
+    "PEN-F22": {
+      "motivo": "La explicacion presentaba el 1,5% de la garantia de pension minima como 'adicional' al 16%; la guia lo describe como parte de la cotizacion.",
+      "explicacion": "Del 16% de la cotizacion, el 3% se destina al pago de la prima del seguro previsional (que cubre invalidez y muerte de origen comun) y a la comision de administracion de la AFP (guia de Pensiones, seccion 2.3). Por separado, todos los afiliados al RAIS aportan 1,5% de la cotizacion al fondo de garantia de pension minima, que administran las mismas AFP (seccion 2.2)."
+    },
+    "PEN-AF04": {
+      "motivo": "La guia (seccion 9.2) presenta cuatro principios; las 'acciones del consumidor' son un apartado distinto, no un quinto principio.",
+      "pregunta": "Cual de los siguientes es uno de los principios de proteccion al consumidor financiero en el Sistema General de Pensiones, segun la guia?",
+      "explicacion": "Los principios de la seccion 9.2 de la guia (art. 2.6.10.1.2 del Decreto 2555 de 2010 y art. 3 de la Ley 1328 de 2009) son: debida diligencia; transparencia e informacion cierta, suficiente y oportuna; manejo adecuado de los conflictos de interes, que hace prevalecer el interes del consumidor sobre el de la administradora y sus socios, incluso al contratar la poliza previsional y la renta vitalicia a precios de mercado; y educacion para el consumidor financiero."
+    },
+    "PEN-AF06": {
+      "motivo": "Segun la guia (seccion 5.6), la exigencia sobre riesgos ASG y climaticos se refiere a la politica de inversion de los fondos de pensiones obligatorias y de los portafolios de cesantias de la AFP, no a los FVP.",
+      "pregunta": "La politica de inversion que una AFP define para los fondos de pensiones obligatorias y los portafolios de cesantias debe incluir la gestion de los riesgos ASG (ambientales, sociales y de gobierno) y climaticos. Que ocurre si la AFP decide NO incluir el analisis de estos riesgos?",
+      "explicacion": "Segun la Circular Basica Juridica (capitulo IV, titulo III, parte II), la politica de inversion debe especificar como la integracion de los factores ASG y climaticos responde a los objetivos de cada tipo de fondo de pensiones y de los portafolios de cesantias. En caso contrario, la politica debe establecer explicitamente las razones por las cuales la AFP no incluye el analisis de esos riesgos (guia de Pensiones, seccion 5.6)."
+    },
+    "PEN-MILA03": {
+      "motivo": "La explicacion mezclaba nombres de pilares que no estan en la guia.",
+      "explicacion": "Segun la guia (seccion 1.2), el sistema de proteccion a la vejez se estructura en tres pilares: subsidiado (que en la grafica del sistema de proteccion social aparece como pilar solidario, con prestaciones no contributivas o semicontributivas como los BEPS), contributivo (RPM y RAIS) y voluntario. 'Estatal' no es uno de ellos."
+    },
+    "PEN-13": {
+      "motivo": "La explicacion afirmaba que el termino 'solidario' es incorrecto, pero la guia usa ambos nombres.",
+      "explicacion": "Segun la guia (seccion 1.2), el sistema de proteccion a la vejez se estructura en tres pilares: subsidiado (para la poblacion de menores ingresos, con prestaciones no contributivas o semicontributivas como los BEPS; en la grafica del sistema de proteccion social aparece como pilar solidario), contributivo (RPM administrado por Colpensiones y RAIS administrado por las AFP) y voluntario."
+    },
+    "PEN-15": {
+      "motivo": "La guia atribuye el contenido de los planes al Decreto 2555 de 2010, no al EOSF.",
+      "pregunta": "Segun la guia de Pensiones, cual de los siguientes NO es un elemento que deba contener todo plan voluntario de pensiones?"
+    },
+    "PEN-B03": {
+      "motivo": "La explicacion extendia la doble asesoria al traslado entre AFP; la guia la limita al traslado de regimen.",
+      "explicacion": "En el traslado de regimen (RPM a RAIS o viceversa), las administradoras de ambos regimenes deben garantizar que el afiliado reciba asesoria como condicion previa para que proceda el traslado; el procedimiento debe surtirse dentro de los 20 dias habiles siguientes a la solicitud (guia de Pensiones, seccion 9.3.1). No aplica a un simple cambio de AFP dentro del RAIS."
+    },
+    "PEN-C05": {
+      "motivo": "La guia (seccion 8.9) solo describe la exencion para traslados hacia fondos de pensiones voluntarias, con condiciones especificas.",
+      "opciones": {
+        "A": "Siempre gravado sin excepcion",
+        "B": "Exento cuando la cuenta de origen y la de destino estan en el mismo establecimiento de credito y a nombre de un mismo y unico titular",
+        "C": "Gravado al doble de la tarifa ordinaria por tratarse de productos pensionales",
+        "D": "Sujeto a un impuesto distinto, el IVA"
+      },
+      "respuesta": "B",
+      "explicacion": "Los traslados hacia fondos de pensiones voluntarias estan exentos del GMF (4 x 1.000), sin limite, cuando la cuenta de origen y la de destino estan en el mismo establecimiento de credito y a nombre de un mismo y unico titular. Los retiros tambien estan exentos hasta el pago al pensionado, afiliado o beneficiario (guia de Pensiones, seccion 8.9)."
+    },
+    "PEN-MILP01": {
+      "motivo": "La afiliada no ha elegido fondo, por lo que la tabla aplicable es la de asignacion por defecto (art. 2.6.11.1.5), no la de convergencia; la explicacion ademas citaba un archivo interno.",
+      "pregunta": "Una afiliada de 43 anos del RAIS no ha manifestado ninguna eleccion sobre el tipo de fondo. Segun la tabla de asignacion por defecto del esquema de multifondos, como se distribuyen sus recursos al cumplir esa edad?",
+      "explicacion": "Segun la tabla de asignacion por defecto (art. 2.6.11.1.5 del Decreto 2555 de 2010; guia de Pensiones, seccion 4.3), las mujeres menores de 42 anos estan 100% en el fondo de Mayor Riesgo; a los 42 anos pasan a 80% Mayor Riesgo y 20% Moderado, y a los 43 anos a 60% Mayor Riesgo y 40% Moderado (luego 40%/60%). A medida que se acerca la edad de pension, los aportes se van abonando a fondos de menor exposicion al riesgo."
+    },
+    "PEN-MILP02": {
+      "motivo": "La explicacion citaba un archivo interno y mezclaba la permanencia de 10 anos con otra condicion.",
+      "explicacion": "Los retiros de un FVP conservan su condicion de renta exenta (capital y rendimientos) si se cumple cualquiera de estos requisitos: permanencia de cada aporte por mas de 10 anos, cumplir los requisitos para la pension de vejez, o destinar los recursos a la adquisicion de vivienda, amortizacion de creditos de vivienda o leasing habitacional (guia de Pensiones, seccion 8.5)."
+    },
+    "PEN-MILP03": {
+      "motivo": "La explicacion citaba un archivo interno.",
+      "explicacion": "Los traslados hacia fondos de pensiones voluntarias estan exentos del GMF (4 x 1.000) cuando la cuenta de origen y destino estan en el mismo establecimiento y a nombre del mismo titular, y los retiros estan exentos hasta el pago al pensionado, afiliado o beneficiario, sin limite (guia de Pensiones, seccion 8.9)."
+    },
+    "PEN-08": {
+      "motivo": "La explicacion tenia una referencia interna ('ver tema relacionado').",
+      "explicacion": "La ficha tecnica de cada portafolio de un FVP debe actualizarse mensualmente, dentro de los 5 dias habiles siguientes al ultimo dia calendario del mes, publicarse en la pagina de internet y mantenerse publicada al menos 12 meses (guia de Pensiones, seccion 5.10.4). El extracto del participe es otro documento: se remite al menos trimestralmente."
+    },
+    "ADP-06": {
+      "motivo": "La opcion D traia una aclaracion entre parentesis que la delataba.",
+      "opciones": {
+        "A": "wb x (Rp - Rb)",
+        "B": "(wp - wb) x (R del activo - Retorno total del benchmark)",
+        "C": "wp x Rp",
+        "D": "Rp - Rb"
+      }
+    },
+    "ADP-B02": {
+      "motivo": "La opcion A traia una aclaracion entre parentesis.",
+      "opciones": {
+        "A": "6,00%",
+        "B": "3,62%",
+        "C": "14,50%",
+        "D": "20,00%"
+      }
+    },
+    "ADP-B07": {
+      "motivo": "La opcion A traia una aclaracion entre parentesis.",
+      "opciones": {
+        "A": "15,0%",
+        "B": "11,2%",
+        "C": "5,0%",
+        "D": "0,0%"
+      }
+    },
+    "FIC-SIT02": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "Puede comprometer los 200 millones, porque los FCP no tienen limite de monto por cliente inversionista",
+        "B": "Puede comprometer como maximo 160 millones de pesos, por lo que debe reducir el monto",
+        "C": "Puede comprometer como maximo 24 millones de pesos",
+        "D": "No puede invertir, porque los FCP solo admiten inversionistas profesionales"
+      },
+      "respuesta": "B"
+    },
+    "RIE-C02": {
+      "motivo": "El primer ejemplo (no poder colocar CDT a tasas competitivas) es riesgo de liquidez de fondeo segun la guia ('necesidad de asumir costos inusuales de fondeo'), no de mercado.",
+      "pregunta": "Un banco no puede vender rapidamente un bloque grande de acciones de su portafolio sin castigar fuertemente el precio, porque esa accion tiene muy pocos participantes en el mercado. Por separado, sus activos liquidos disponibles resultan insuficientes frente a sus obligaciones de corto plazo. Estas dos situaciones ejemplifican, respectivamente:",
+      "opciones": {
+        "A": "Riesgo de liquidez de mercado y riesgo de liquidez de fondeo",
+        "B": "Riesgo de credito en ambos casos",
+        "C": "Riesgo de liquidez de fondeo en ambos casos",
+        "D": "Riesgo operacional en ambos casos"
+      },
+      "respuesta": "A",
+      "explicacion": "Segun la guia de Riesgos (seccion 4.2.3), el riesgo de liquidez de mercado se da cuando la capacidad de generar o deshacer posiciones a precios de mercado se ve limitada por falta de profundidad del mercado o cambios drasticos en precios (como una accion con pocos participantes). El riesgo de liquidez de fondeo se manifiesta en la insuficiencia de activos liquidos para cumplir con los flujos de caja o en la necesidad de asumir costos inusuales de fondeo."
+    },
+    "RIE-02": {
+      "motivo": "La explicacion tenia comentarios sobre el texto de la guia ajenos al tema.",
+      "explicacion": "Segun la guia de Riesgos (seccion 6.2, numeral 1.2 del capitulo XXXI de la CBCF), las entidades vigiladas deben diseñar, implementar y mantener un Sistema Integral de Administracion de Riesgos (SIAR): un conjunto de politicas, estrategias, practicas, procedimientos, metodologias, controles y umbrales o limites que, de manera integrada y coordinada, les permite administrar los riesgos inherentes a su actividad, con las etapas de identificacion, medicion, control y monitoreo."
+    },
+    "RIE-SIT02": {
+      "motivo": "Las opciones traian la justificacion, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "$0",
+        "B": "$85.000.000",
+        "C": "$42.500.000",
+        "D": "No se puede calcular sin conocer la correlacion entre el portafolio y el benchmark"
+      }
+    },
+    "RIE-SIT03": {
+      "motivo": "Las opciones traian la justificacion, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "Riesgo de mercado; factor danos a activos fisicos",
+        "B": "Riesgo operacional; factor ejecucion y administracion de procesos",
+        "C": "Riesgo operacional; factor fraude interno",
+        "D": "Riesgo de credito; factor clientes, productos y practicas empresariales"
+      }
+    },
+    "RIE-SIT04": {
+      "motivo": "Las opciones traian la justificacion, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "Escenario basico",
+        "B": "Escenario de deterioro macroeconomico",
+        "C": "Escenario de crisis de la deuda soberana",
+        "D": "Backtesting"
+      }
+    },
+    "RIE-SIT05": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "-$0,0229",
+        "B": "+$0,0229",
+        "C": "-$0,0245",
+        "D": "-$2,29"
+      }
+    },
+    "RIE-SIT06": {
+      "motivo": "Las opciones incorrectas se autodescribian como confusiones.",
+      "opciones": {
+        "A": "$50.000 millones",
+        "B": "$5.000 millones",
+        "C": "$4.500 millones",
+        "D": "$15.000 millones"
+      }
+    },
+    "RIE-SIT09": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "$20.000.000",
+        "B": "$13.000.000",
+        "C": "$7.000.000",
+        "D": "$175.000.000"
+      }
+    },
+    "RIE-MILP01": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "$1.437.500",
+        "B": "$1.250.000",
+        "C": "$143.750.000",
+        "D": "$14.375.000"
+      }
+    },
+    "AEF-D02": {
+      "motivo": "El enunciado podia confundirse con el 'grado de apalancamiento' (Pasivo/Patrimonio, formula 17 de la guia); ademas la opcion correcta traia una aclaracion que la delataba.",
+      "pregunta": "Segun la guia de Analisis Economico, como se calcula el coeficiente de apalancamiento financiero, tambien llamado multiplicador del patrimonio?",
+      "opciones": {
+        "A": "Activo total / Patrimonio",
+        "B": "Pasivo total / Activo total",
+        "C": "Utilidad neta / Patrimonio",
+        "D": "Ventas netas / Activo total"
+      },
+      "respuesta": "A",
+      "explicacion": "El coeficiente de apalancamiento financiero (multiplicador del patrimonio) es Activo total / Patrimonio (formula 18 de la guia); por ejemplo, 3.960 / 2.200 = 1,8 significa que por cada $1 de patrimonio hay $1,8 de activos. No debe confundirse con el grado de endeudamiento (Pasivo total / Activo total, formula 15), ni con el grado de apalancamiento (Pasivo total / Patrimonio, formula 17)."
+    },
+    "AEF-SIT04": {
+      "motivo": "Las opciones traian la justificacion, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "Cobertura de 1,2 veces; si cumple el covenant",
+        "B": "Cobertura de 1,2 veces; no cumple el covenant",
+        "C": "Cobertura de 0,83 veces; si cumple el covenant",
+        "D": "Cobertura de 1,5 veces; cumple exactamente el minimo"
+      }
+    },
+    "AEF-SIT06": {
+      "motivo": "Las opciones incorrectas se autodescribian como errores de formula.",
+      "opciones": {
+        "A": "Aproximadamente 186,67 toneladas",
+        "B": "Aproximadamente 94.500 toneladas",
+        "C": "Aproximadamente 0,04 toneladas",
+        "D": "Aproximadamente 0,01 toneladas"
+      }
+    },
+    "AEF-SIT08": {
+      "motivo": "Las opciones traian el calculo entre parentesis, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "7,69%; el analista uso como denominador la poblacion en edad de trabajar en vez de la PEA",
+        "B": "5,00%; el analista no se equivoco, porque ambos denominadores son validos",
+        "C": "8,33%; el denominador correcto son los ocupados",
+        "D": "50,00%; el denominador correcto es la suma de la PEA y la poblacion en edad de trabajar"
+      }
+    },
+    "AEF-MILP02": {
+      "motivo": "Las opciones traian el calculo y la descripcion del error, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "10,00%",
+        "B": "9,09%",
+        "C": "110,00%",
+        "D": "1,10%"
+      }
+    },
+    "AUT-09": {
+      "motivo": "La lista de 'instrumentos del SARLAFT' no coincidia con la guia; el tema esta en la guia de Regulacion (seccion 8.5), por lo que se reescribe y se reasigna a ese modulo.",
+      "materia": "Regulacion",
+      "pregunta": "Segun la guia de Regulacion, cuales de los siguientes son instrumentos del SARLAFT?",
+      "opciones": {
+        "A": "Senales de alerta, segmentacion de los factores de riesgo, y seguimiento y consolidacion de operaciones",
+        "B": "Reporte a la UIAF, capacitacion, auditoria interna y revisoria fiscal",
+        "C": "Manual de riesgos, comite de auditoria, oficial de cumplimiento y matriz de riesgos",
+        "D": "Codigo de buen gobierno, codigo de etica, reglamento interno y politica de conflictos de interes"
+      },
+      "respuesta": "A",
+      "explicacion": "La guia de Regulacion (seccion 8.5) presenta como instrumentos del SARLAFT las senales de alerta o alertas tempranas, la segmentacion de los factores de riesgo (clientes, productos, canales de distribucion y jurisdicciones) y el seguimiento y consolidacion de operaciones. El conocimiento del cliente es uno de los mecanismos del sistema."
+    },
+    "MAT-12": {
+      "motivo": "Una opcion traia una explicacion entre parentesis que la delataba.",
+      "opciones": {
+        "A": "0,012%",
+        "B": "0,12%",
+        "C": "1,20%",
+        "D": "12,00%"
+      }
+    },
+    "MAT-B02": {
+      "motivo": "Las opciones traian entre parentesis el metodo usado ('suma directa', 'combinacion geometrica'), lo que delataba la respuesta.",
+      "opciones": {
+        "A": "9,20% E.A.",
+        "B": "9,41% E.A.",
+        "C": "4,00% E.A.",
+        "D": "5,20% E.A."
+      }
+    },
+    "MAT-C01": {
+      "motivo": "Formato numerico en ingles y una opcion que se autodescribia como 'interes simple'.",
+      "pregunta": "Un capital de $8.000.000 se invierte a una tasa de interes compuesto del 0,8% mensual vencido durante 12 meses. Cual es el interes total ganado al final del periodo (redondeado al peso)?",
+      "opciones": {
+        "A": "$768.000",
+        "B": "$802.710",
+        "C": "$8.802.710",
+        "D": "$960.000"
+      },
+      "respuesta": "B",
+      "explicacion": "VF = 8.000.000 x (1,008)^12 = $8.802.710. El interes ganado es VF - VP = 8.802.710 - 8.000.000 = $802.710. Con interes simple seria 8.000.000 x 0,008 x 12 = $768.000, y $8.802.710 es el valor futuro, no el interes."
+    },
+    "MAT-C02": {
+      "motivo": "Formato numerico en ingles y una opcion que se autodescribia ('son iguales').",
+      "pregunta": "Una tasa de interes del 7% trimestre anticipado (T.A.) equivale a que tasa trimestre vencido (T.V.)?",
+      "opciones": {
+        "A": "7,00% T.V.",
+        "B": "6,54% T.V.",
+        "C": "7,53% T.V.",
+        "D": "14,00% T.V."
+      },
+      "respuesta": "C",
+      "explicacion": "iv = ia / (1 - ia) = 0,07 / 0,93 = 7,53% T.V. La tasa vencida equivalente a una anticipada siempre es mayor, porque el interes anticipado se cobra sobre un capital efectivamente menor. El 6,54% resulta de aplicar por error la formula inversa (ia = iv/(1+iv))."
+    },
+    "MAT-C03": {
+      "motivo": "Una opcion se autodescribia como 'suma directa de las tasas'.",
+      "opciones": {
+        "A": "11,00% E.A.",
+        "B": "11,30% E.A.",
+        "C": "5,66% E.A.",
+        "D": "6,50% E.A."
+      }
+    },
+    "MAT-C04": {
+      "motivo": "Formato numerico en ingles y una opcion que se autodescribia.",
+      "pregunta": "Una persona ahorra $300.000 mensuales durante 4 anos (48 meses) en una cuenta que reconoce 1,5% mensual, con depositos al final de cada mes. Cual sera aproximadamente el valor acumulado al final del periodo?",
+      "opciones": {
+        "A": "$14.400.000",
+        "B": "$20.869.566",
+        "C": "$25.000.000",
+        "D": "$21.182.609"
+      },
+      "respuesta": "B",
+      "explicacion": "VF de una anualidad vencida = 300.000 x [(1,015)^48 - 1] / 0,015 = $20.869.566. $14.400.000 es la suma simple de los depositos, sin intereses, y $21.182.609 corresponde a una anualidad anticipada (depositos al inicio de cada mes)."
+    },
+    "MAT-C05": {
+      "motivo": "Formato numerico en ingles y una opcion que se autodescribia.",
+      "pregunta": "Un inversionista invierte hoy $100 y recibe $140 dentro de 200 dias. Con base 365, cual es la tasa efectiva anual (E.A.) implicita aproximada?",
+      "opciones": {
+        "A": "40,00% E.A.",
+        "B": "84,79% E.A.",
+        "C": "20,00% E.A.",
+        "D": "73,00% E.A."
+      },
+      "respuesta": "B",
+      "explicacion": "Tasa E.A. = (140/100)^(365/200) - 1 = 1,4^1,825 - 1 = 84,79% E.A. El 40% es el retorno del periodo sin anualizar y el 73% es su anualizacion lineal (40% x 365/200), que ignora la capitalizacion."
+    },
+    "MAT-SIT01": {
+      "motivo": "Las opciones traian la justificacion del calculo y la opcion D estaba copiada de otra pregunta (hablaba de '60 meses').",
+      "opciones": {
+        "A": "$1.136.364",
+        "B": "$1.759.559",
+        "C": "$1.638.373",
+        "D": "$1.791.231"
+      },
+      "respuesta": "B",
+      "explicacion": "Primero se capitaliza el credito durante los 4 meses de gracia: VF = 25.000.000 x (1,018)^4 = $26.849.186. Luego se calcula la cuota de una anualidad vencida con ese valor, i = 1,8% y n = 18: A = 26.849.186 x [0,018 / (1 - 1,018^-18)] = $1.759.559 (guia de Matematicas Financieras, seccion 7.3, anualidad diferida). $1.638.373 ignora el periodo de gracia, $1.791.231 capitaliza 5 meses en vez de 4 y $1.136.364 divide el credito entre 22 meses sin intereses."
+    },
+    "MAT-SIT02": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "4,60% E.A.",
+        "B": "1,18% E.A.",
+        "C": "18,87% E.A.",
+        "D": "18,59% E.A."
+      }
+    },
+    "MAT-SIT03": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "VPN = $4.634.347; el proyecto se acepta",
+        "B": "VPN = $18.133.777; el proyecto se acepta",
+        "C": "VPN = $40.000.000; el proyecto se acepta",
+        "D": "VPN = -$4.634.347; el proyecto se rechaza"
+      }
+    },
+    "MAT-SIT04": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "$1.000.000",
+        "B": "$688.569",
+        "C": "$1.408.569",
+        "D": "$11.715.435"
+      }
+    },
+    "MAT-SIT06": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "13,00% E.A.",
+        "B": "13,74% E.A.",
+        "C": "13,45% E.A.",
+        "D": "13,08% E.A."
+      }
+    },
+    "MAT-SIT07": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "8,54% E.A.",
+        "B": "8,30% E.A.",
+        "C": "7,46% E.A.",
+        "D": "4,52% E.A."
+      }
+    },
+    "MAT-SIT08": {
+      "motivo": "Algunas opciones traian la justificacion del calculo.",
+      "opciones": {
+        "A": "Recibe $77.600.000; tasa T.V. equivalente de 3,09%",
+        "B": "Recibe $80.000.000; tasa T.V. equivalente de 3,00%",
+        "C": "Recibe $77.600.000; tasa T.V. equivalente de 3,00%",
+        "D": "Recibe $77.600.000; tasa T.V. equivalente de 2,91%"
+      }
+    },
+    "MAT-SIT09": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "$45.644.739",
+        "B": "$50.000.000",
+        "C": "$17.421.043",
+        "D": "$67.421.043"
+      }
+    },
+    "MAT-SIT10": {
+      "motivo": "Las opciones traian la justificacion del calculo, lo que delataba la respuesta.",
+      "opciones": {
+        "A": "$38.400",
+        "B": "$0",
+        "C": "$960.000",
+        "D": "$76.800"
+      }
+    },
+    "FIC-MILB02": {
+      "motivo": "La explicacion mencionaba un limite de 50% para fondos bursatiles que no aparece en la guia.",
+      "explicacion": "En un FIC abierto, un solo inversionista no puede mantener directa o indirectamente, a traves de una cuenta omnibus, una participacion superior al 10% del valor patrimonial del fondo; en los FIC cerrados el limite es 60%. Ninguno de los dos limites aplica durante el primer ano de operacion del fondo (guia de FIC, tabla 1)."
+    },
+    "ETI-09": {
+      "explicacion": "Los 8 principios de la directriz de la Superintendencia de Sociedades (Ley 1778 de 2016) son: Diagnostico y Alta Gerencia; Evaluacion de riesgos relacionada con el soborno internacional; Programa de etica empresarial; Funcionario encargado de velar por el cumplimiento de leyes y reglamentos; Debidas diligencias; Control y monitoreo; Revelacion de informacion; y Canales de comunicacion. El compromiso de la alta direccion corresponde a 'Diagnostico y Alta Gerencia' y los mecanismos de denuncia a 'Canales de comunicacion'; el entrenamiento etico no figura entre los 8."
+    },
+    "ETI-B05": {
+      "explicacion": "Los 8 principios de la directriz de la Superintendencia de Sociedades (Ley 1778 de 2016) son: Diagnostico y Alta Gerencia; Evaluacion de riesgos relacionada con el soborno internacional; Programa de etica empresarial; Funcionario encargado de velar por el cumplimiento de leyes y reglamentos; Debidas diligencias; Control y monitoreo; Revelacion de informacion; y Canales de comunicacion. Las debidas diligencias son el proceso para identificar y evaluar los riesgos de las actividades de la persona juridica, sus subordinadas o contratistas. Las demas opciones no aparecen en la directriz."
+    },
+    "ETI-MILB01": {
+      "opciones": {
+        "A": "lealtad, transparencia del mercado, uso adecuado de la informacion, confidencialidad y reserva, profesionalismo",
+        "B": "reserva, profesionalismo, honestidad, claridad, transparencia",
+        "C": "celeridad, oportunidad, eficiencia, claridad, responsabilidad",
+        "D": "transparencia, manejo adecuado de la informacion, celeridad, austeridad"
+      },
+      "explicacion": "El articulo 7.6.1.1.3 del Decreto 2555 de 2010 establece 6 principios orientadores para el manejo de conflictos de interes e informacion privilegiada: transparencia del mercado, confidencialidad y reserva, uso adecuado de la informacion, lealtad, profesionalismo y respeto de la ley. Las demas opciones incluyen elementos que no son de esa lista (honestidad, claridad, celeridad, austeridad, etc.)."
+    },
+    "ETI-D02": {
+      "opciones": {
+        "A": "Cometer un error de calculo no intencional en una operacion",
+        "B": "Obtener una ventaja excesiva para si mismo o para un tercero, afectando a un tercero o al mercado, en el desarrollo de las operaciones o actividades de intermediacion",
+        "C": "Cobrar la comision maxima permitida por el reglamento",
+        "D": "Rechazar una orden de un cliente por razones de cumplimiento normativo"
+      },
+      "explicacion": "La guia define el deber de no defraudar como abstenerse de obtener una ventaja excesiva para si o para un tercero, afectando a un tercero o al mercado, en el desarrollo de las operaciones o las actividades de intermediacion."
+    },
+    "ETI-MILD03": {
+      "opciones": {
+        "A": "¿Puedo justificar razonablemente mis acciones?",
+        "B": "¿Lo que acabo de hacer es ilegal?",
+        "C": "¿Son mis acciones lo mejor que se puede hacer en el corto plazo?",
+        "D": "¿Cómo reaccionarían mi madre, padre, hermano o hermana si les dijera lo que he hecho?"
+      },
+      "explicacion": "La guia propone tener presentes las normas sociales (¿como reaccionarian otras personas si se enteraran de lo que he hecho?) y, como otra buena prueba, preguntarse como reaccionarian la madre, el padre o los hermanos si se les contara lo hecho. Justificar las acciones, la legalidad estricta o la conveniencia de corto plazo no son criterios eticos suficientes."
+    },
+    "ETI-MILE02": {
+      "opciones": {
+        "A": "Nunca hay una opcion que sea evidentemente mejor que las demas soluciones posibles.",
+        "B": "El proceso interno y reflexivo que usted realiza, solo o acompañado, antes de actuar.",
+        "C": "En tanto usted no haga nada ilegal o antisocial, su decision siempre va a ser etica.",
+        "D": "Siempre hay una opcion que es evidentemente mejor que las demas soluciones posibles."
+      },
+      "explicacion": "Segun la guia de Etica e Integridad (2024), el punto central y relevante en la toma de decisiones eticas es el proceso interno y reflexivo que realiza un individuo, a solas o acompañado, antes de actuar. El cumplimiento legal no basta: es posible actuar con poca etica sin transgredir la ley."
+    },
+    "PEN-MILB07": {
+      "pregunta": "Segun los principios orientadores sobre conflictos de interes y manejo de informacion privilegiada (Decreto 2555 de 2010), cual de las siguientes conductas de una administradora de fondos de pensiones NO es una expresion del principio de lealtad, sino de otro principio?",
+      "opciones": {
+        "A": "Abstenerse de revelar a otras administradoras la asignacion estrategica de activos de sus fondos",
+        "B": "Abstenerse de obrar cuando se tiene un conflicto de interes",
+        "C": "Abstenerse de dar a los afiliados informacion ficticia, incompleta o inexacta",
+        "D": "Evitar participar bajo cualquier forma en operaciones no representativas del mercado"
+      },
+      "respuesta": "A",
+      "explicacion": "Segun la guia de Pensiones (seccion 3.5), la lealtad es la obligacion de obrar de manera integra, franca, fiel y objetiva con todas las personas que intervienen en el mercado, y se expresa en: abstenerse de obrar si se tienen conflictos de interes; abstenerse de dar informacion ficticia, incompleta o inexacta; omitir conductas que puedan provocar por error la compra o venta de valores, y evitar participar en operaciones no representativas del mercado. No revelar la asignacion estrategica de activos a otras administradoras corresponde al principio de reserva: abstenerse de revelar informacion que, por su naturaleza, no puede ser divulgada."
+    }
+  },
+  "excluir": {
+    "REG-C03": "Duplicado de REG-07 (misma pregunta y misma respuesta: polizas de seguro y titulos de capitalizacion).",
+    "REG-12": "Duplicado de REG-MILA01 (operacion de contado T+0 a T+3).",
+    "REG-C05": "Duplicado de REG-MILA01 (operacion de contado T+0 a T+3).",
+    "FIC-F14": "Pregunta sobre como esta redactada la guia (cuantos gastos lista y si desagrega comisiones), no sobre contenido evaluable.",
+    "FIC-C04": "Duplicado de FIC-06 (el gerente documenta los problemas en los envios de informacion); ademas llamaba al gerente 'representante legal', lo cual no dice la guia.",
+    "FIC-B04": "Duplicado de FIC-01 (prohibicion de afirmaciones enganosas en la promocion).",
+    "FIC-D01": "Duplicado de FIC-MILC03 y FIC-SIT05 (inversion propia de la administradora: 15% y 1 ano).",
+    "FIC-F06": "Duplicado de FIC-MILB07 (concentracion minima de 75% en FICI).",
+    "FIC-F18": "Duplicado de FIC-MILC05 (una familia no puede estar conformada por otras familias).",
+    "PEN-12": "Duplicado de PEN-11 (entidades que pueden administrar fondos voluntarios de pension).",
+    "PEN-14": "Duplicado de PEN-AF03 y PEN-MILB01 (principio de debida diligencia).",
+    "PEN-D05": "Duplicado de PEN-SIT02 (retiro de cotizaciones voluntarias del FPO con 6 meses de antelacion).",
+    "RIE-B01": "Pregunta sobre la nomenclatura de la guia 'de Asesor Financiero' (no aplica a Operador) y duplicado de RIE-02 (SIAR).",
+    "RIE-C01": "Duplicado de RIE-01 (tracking error).",
+    "RIE-C03": "Duplicado de RIE-04 (TES tasa fija expuesto a riesgo de tasa de interes).",
+    "AUT-C01": "Duplicado de AUT-01 (suspension automatica por no pago de la multa).",
+    "AUT-C03": "Duplicado de AUT-05 (ante la duda, actuar como si existiera el conflicto de interes).",
+    "AUT-C04": "Duplicado de AUT-03 (contenido del documento soporte de la recomendacion profesional).",
+    "AUT-MILD01": "Duplicado de AUT-MILD02 (principios del sistema de control interno).",
+    "AUT-E13": "Duplicado de AUT-MILP01 y ademas impreciso: los intermediarios cambiarios si quedan sujetos a AMV cuando se afilian voluntariamente al esquema de divisas (guia de Autorregulacion, seccion 1)."
+  },
+  "revisar": {}
+}

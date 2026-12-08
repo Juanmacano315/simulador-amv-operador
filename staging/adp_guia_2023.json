@@ -1,0 +1,860 @@
+[
+  {
+    "id": "ADP-G01",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV de Administracion de Portafolios, cual de las siguientes NO es una de las cuatro funciones de la administracion de portafolios?",
+    "opciones": {
+      "A": "Conocimiento del cliente",
+      "B": "Generacion del perfil del cliente",
+      "C": "Garantizar al cliente una rentabilidad minima pactada",
+      "D": "Seguimiento"
+    },
+    "respuesta": "C",
+    "explicacion": "Las cuatro funciones son: conocimiento del cliente, generacion del perfil del cliente, creacion y ejecucion de la estrategia de inversion, y seguimiento. Garantizar rentabilidades no es una funcion del administrador (guia ADDP, numeral 1.2)."
+  },
+  {
+    "id": "ADP-G02",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, el Investment Policy Statement (IPS) se caracteriza porque:",
+    "opciones": {
+      "A": "Lo acuerdan de manera conjunta el administrador y el cliente, y regula aspectos como horizonte de inversion, retorno objetivo, liquidez y nivel de riesgo tolerable",
+      "B": "Lo expide la Superintendencia Financiera para cada cliente",
+      "C": "Una vez firmado no puede modificarse durante la vida del portafolio",
+      "D": "Solo es exigible a los inversionistas institucionales"
+    },
+    "respuesta": "A",
+    "explicacion": "El IPS es un documento acordado entre administrador y cliente que delimita y guia la estrategia (horizonte, retorno objetivo, liquidez, riesgo tolerable). En la etapa de seguimiento, administrador y cliente pueden actualizarlo o modificarlo (guia ADDP, numerales 1.2.2 y 1.2.4)."
+  },
+  {
+    "id": "ADP-G03",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual de las siguientes es una caracteristica de un IPS INADECUADO, segun la guia AMV?",
+    "opciones": {
+      "A": "Brinda orientacion sobre la construccion del portafolio y su gestion continua",
+      "B": "Esta escrito unicamente para satisfacer requisitos normativos o de cumplimiento",
+      "C": "Ayuda a mantener el enfoque en el mandato del inversionista frente a las condiciones cambiantes del mercado",
+      "D": "Sirve como herramienta para mantener a los inversionistas enfocados en sus objetivos declarados"
+    },
+    "respuesta": "B",
+    "explicacion": "Los IPS inadecuados se escriben solo para cumplir la norma, son vagos, no permiten probar la eficacia del diseno del portafolio y admiten comparaciones arbitrarias con benchmarks. Las demas opciones describen IPS adecuados (guia ADDP, numeral 2.5.7)."
+  },
+  {
+    "id": "ADP-G04",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un inversionista sabe que dentro de 18 meses debe pagar la cuota inicial de un apartamento con parte de su portafolio. Dentro de las restricciones de inversion descritas en la guia AMV, esta situacion corresponde a:",
+    "opciones": {
+      "A": "Consideraciones fiscales",
+      "B": "Factores legales y regulatorios",
+      "C": "Circunstancias unicas",
+      "D": "Necesidades de liquidez"
+    },
+    "respuesta": "D",
+    "explicacion": "Las necesidades de liquidez son las salidas de efectivo esperadas y requeridas en momentos futuros especificos (guia ADDP, numeral 2.1.2)."
+  },
+  {
+    "id": "ADP-G05",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un cliente le pide a su administrador excluir del portafolio a las empresas con alto impacto ambiental negativo, por convicciones personales. Segun la guia AMV, esta restriccion de inversion se clasifica como:",
+    "opciones": {
+      "A": "Circunstancias unicas",
+      "B": "Factores legales y regulatorios",
+      "C": "Necesidades de liquidez",
+      "D": "Horizonte de tiempo"
+    },
+    "respuesta": "A",
+    "explicacion": "Las circunstancias unicas son restricciones propias de cada inversionista relacionadas, por ejemplo, con valores como los impactos sociales o ambientales de las inversiones. Los factores legales son exogenos y afectan sobre todo a institucionales (guia ADDP, numeral 2.1.2)."
+  },
+  {
+    "id": "ADP-G06",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, un perfil de riesgo es:",
+    "opciones": {
+      "A": "La volatilidad historica del portafolio del cliente",
+      "B": "Una evaluacion combinada de la voluntad y la capacidad de un inversionista para asumir riesgos",
+      "C": "La calificacion crediticia del cliente ante las centrales de riesgo",
+      "D": "La edad del inversionista frente a su fecha esperada de retiro"
+    },
+    "respuesta": "B",
+    "explicacion": "El perfil de riesgo combina la voluntad (tolerancia) y la capacidad de asumir riesgos; las inversiones son adecuadas solo si sus riesgos caben dentro de los limites de ambos factores (guia ADDP, numeral 2.2)."
+  },
+  {
+    "id": "ADP-G07",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un inversionista prefiere operaciones de menor retorno pero con un alto porcentaje de exito, y busca inversiones de corto o mediano plazo aunque esto implique sacrificar rentabilidad. Segun la clasificacion de la guia AMV, su perfil es:",
+    "opciones": {
+      "A": "Muy conservador",
+      "B": "Moderado",
+      "C": "Conservador",
+      "D": "Arriesgado"
+    },
+    "respuesta": "C",
+    "explicacion": "Esa es la definicion de perfil conservador. El muy conservador muestra una minima tolerancia al riesgo y se enfoca en proteger su patrimonio; el moderado acepta activos de riesgo medio con rendimientos promedio (guia ADDP, numeral 2.2)."
+  },
+  {
+    "id": "ADP-G08",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la clasificacion de factores de riesgo de la guia AMV (adaptada de BlackRock), cual de los siguientes es un factor de ESTILO?",
+    "opciones": {
+      "A": "Inflacion",
+      "B": "Crecimiento economico",
+      "C": "Tasas reales",
+      "D": "Momentum"
+    },
+    "respuesta": "D",
+    "explicacion": "Los factores de estilo son valor, volatilidad minima, momentum, calidad y tamano. Crecimiento economico, tasas reales, inflacion, mercados emergentes y liquidez son factores macroeconomicos (guia ADDP, tabla 1)."
+  },
+  {
+    "id": "ADP-G09",
+    "materia": "AdminPortafolios",
+    "pregunta": "En terminos generales, que relacion plantea la guia AMV entre el horizonte de inversion y la volatilidad que puede tolerar un inversionista?",
+    "opciones": {
+      "A": "A mayor horizonte de inversion, mayor capacidad de tolerar volatilidad en el valor del portafolio",
+      "B": "Los horizontes cortos permiten tolerar mas volatilidad porque el dinero se recupera pronto",
+      "C": "El horizonte de inversion no tiene relacion con la volatilidad tolerable",
+      "D": "Un horizonte largo obliga a invertir solo en renta fija de corto plazo"
+    },
+    "respuesta": "A",
+    "explicacion": "Un mayor horizonte temporal significa que el inversionista puede tolerar mas volatilidad; quienes tienen horizontes cortos requieren inversiones mas estables y conservadoras porque necesitaran el dinero pronto (guia ADDP, numeral 2.3)."
+  },
+  {
+    "id": "ADP-G10",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un cliente necesita pagar la universidad de sus hijos en 3 anos y, al mismo tiempo, quiere asegurar su estabilidad economica para el retiro en 25 anos. Segun la guia AMV, lo adecuado es:",
+    "opciones": {
+      "A": "Usar un unico horizonte de 25 anos para todo el portafolio",
+      "B": "Manejar varios horizontes de inversion asociados a los distintos objetivos, reflejados en la politica de inversion",
+      "C": "Usar un unico horizonte de 3 anos para todo el portafolio, por prudencia",
+      "D": "Priorizar el retiro e ignorar el objetivo de educacion"
+    },
+    "respuesta": "B",
+    "explicacion": "La guia indica que puede ser conveniente tener varios horizontes de inversion asociados a diferentes objetivos (por ejemplo, educacion de los hijos y retiro), y que estos deben reflejarse en las condiciones de la politica de inversion (guia ADDP, numeral 2.3)."
+  },
+  {
+    "id": "ADP-G11",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual de las siguientes NO es una caracteristica comun de las inversiones alternativas, segun la guia AMV?",
+    "opciones": {
+      "A": "Menor transparencia",
+      "B": "Tarifas mas altas",
+      "C": "Alta liquidez y regulacion mas estricta que la de las inversiones tradicionales",
+      "D": "Datos historicos de rendimiento y riesgo limitados"
+    },
+    "respuesta": "C",
+    "explicacion": "Las inversiones alternativas (fondos de cobertura, capital privado, commodities, finca raiz, infraestructura) suelen tener menor liquidez, menos regulacion, menor transparencia, tarifas mas altas y datos historicos limitados, y pueden tener correlaciones bajas con los activos tradicionales (guia ADDP, numerales 2.4.1 y 4.2.2)."
+  },
+  {
+    "id": "ADP-G12",
+    "materia": "AdminPortafolios",
+    "pregunta": "La asignacion tactica de activos (TAA) se caracteriza por:",
+    "opciones": {
+      "A": "Determinar la exposicion de largo plazo del portafolio a factores de riesgo sistematicos, cinendose al IPS",
+      "B": "No modificar nunca la estructura original del portafolio",
+      "C": "Replicar exactamente la composicion de un indice de mercado",
+      "D": "Desviarse temporalmente de los pesos de la asignacion estrategica para aprovechar expectativas de corto plazo, siendo un metodo de inversion activa"
+    },
+    "respuesta": "D",
+    "explicacion": "La TAA hace ajustes de corto plazo a las ponderaciones por clase de activo segun su rendimiento esperado, asumiendo el riesgo de desviarse de los resultados de largo plazo. La asignacion estrategica (SAA) se considera pasiva y la tactica, activa (guia ADDP, numerales 2.4.2 y 2.4.3)."
+  },
+  {
+    "id": "ADP-G13",
+    "materia": "AdminPortafolios",
+    "pregunta": "Que enfoque de asignacion estrategica no modifica en ningun momento la estructura original del portafolio, minimiza costos de transaccion y efectos tributarios, pero puede llegar a ser incompatible con el IPS?",
+    "opciones": {
+      "A": "Comprar y mantener",
+      "B": "Rebalanceo sistematico",
+      "C": "Asignacion tactica de activos",
+      "D": "Cobertura activa"
+    },
+    "respuesta": "A",
+    "explicacion": "Comprar y mantener no realiza rebalanceos. El rebalanceo sistematico, en cambio, compra y vende con una periodicidad definida o ante cambios significativos (por ejemplo, +/-10% de la asignacion inicial) y tambien se conoce como indexacion (guia ADDP, numeral 2.4.2)."
+  },
+  {
+    "id": "ADP-G14",
+    "materia": "AdminPortafolios",
+    "pregunta": "En contraste con la teoria moderna del portafolio, la teoria posmoderna del portafolio propone que el riesgo se analice principalmente con base en:",
+    "opciones": {
+      "A": "Exclusivamente la desviacion estandar de los retornos",
+      "B": "El beta frente al portafolio de mercado",
+      "C": "El drawdown, incorporando momentos como la asimetria y la curtosis (riesgo de cola)",
+      "D": "La duracion modificada de los activos"
+    },
+    "respuesta": "C",
+    "explicacion": "La teoria posmoderna sugiere que el analisis basado en el drawdown (caida de un precio maximo a uno minimo en un periodo) refleja mejor la experiencia real del portafolio, considera la falta de liquidez e incluye asimetria y curtosis (guia ADDP, numeral 2.4)."
+  },
+  {
+    "id": "ADP-G15",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un jubilado cuyo principal objetivo es que sus inversiones le generen un flujo de efectivo estable y confiable para sus gastos cotidianos tiene, segun la guia AMV, un objetivo de:",
+    "opciones": {
+      "A": "Preservacion del capital",
+      "B": "Ingreso corriente",
+      "C": "Crecimiento",
+      "D": "Reserva de capital"
+    },
+    "respuesta": "B",
+    "explicacion": "El ingreso corriente busca un flujo de efectivo estable y confiable, generalmente para gastos cotidianos y sobre todo en la jubilacion. La preservacion prioriza no perder capital; la reserva de capital es el efectivo equivalente a algunos meses de gastos (guia ADDP, numeral 2.5.1)."
+  },
+  {
+    "id": "ADP-G16",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, quienes planean retirarse hacia mediados de los 60 anos necesitan portafolios para su retiro que les duren, al menos:",
+    "opciones": {
+      "A": "5 anos",
+      "B": "10 anos",
+      "C": "20 anos",
+      "D": "40 anos"
+    },
+    "respuesta": "C",
+    "explicacion": "Dada la mayor longevidad, la guia senala que quienes planean retirarse hacia mediados de los 60 anos necesitan portafolios que les duren al menos 20 anos (guia ADDP, numeral 2.5.1, objetivo de financiacion del retiro)."
+  },
+  {
+    "id": "ADP-G17",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, cual es el principal riesgo asociado al capital humano y cual es la forma mas directa de cubrirlo?",
+    "opciones": {
+      "A": "El riesgo de incapacitarse por enfermedad o accidente, cubierto mediante un seguro",
+      "B": "El riesgo de tasa de interes, cubierto mediante swaps",
+      "C": "El riesgo cambiario, cubierto mediante forwards de divisas",
+      "D": "El riesgo de inflacion, cubierto mediante TES en UVR"
+    },
+    "respuesta": "A",
+    "explicacion": "El capital humano es el valor economico de la experiencia y habilidades de una persona. Su principal riesgo es la incapacidad por enfermedad o accidente, y la forma mas directa de cubrirlo es un seguro; el seguro de vida cubre la perdida total de ingresos por muerte (guia ADDP, numeral 2.5.2)."
+  },
+  {
+    "id": "ADP-G18",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un cliente tiene una vivienda de $500 millones, un portafolio de $300 millones y un vehiculo de $50 millones. Debe $280 millones de hipoteca y $40 millones en tarjetas de credito. Cual es su patrimonio neto?",
+    "opciones": {
+      "A": "$850 millones",
+      "B": "$580 millones",
+      "C": "$1.170 millones",
+      "D": "$530 millones"
+    },
+    "respuesta": "D",
+    "explicacion": "Patrimonio neto = total activos - total pasivos = (500 + 300 + 50) - (280 + 40) = 850 - 320 = $530 millones (guia ADDP, numeral 2.5.3)."
+  },
+  {
+    "id": "ADP-G19",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un cliente de 30 anos tiene ingresos altos y estables, no tiene necesidades de liquidez y su horizonte es de 25 anos, pero se angustia mucho ante cualquier perdida, por pequena que sea. Segun los conceptos de la guia AMV, este cliente tiene:",
+    "opciones": {
+      "A": "Baja capacidad de riesgo y alta tolerancia al riesgo",
+      "B": "Alta capacidad de riesgo y baja tolerancia al riesgo",
+      "C": "Alta capacidad y alta tolerancia al riesgo",
+      "D": "Baja capacidad y baja tolerancia al riesgo"
+    },
+    "respuesta": "B",
+    "explicacion": "La capacidad de riesgo depende de circunstancias objetivas (horizonte, liquidez, ingresos, riqueza), que aqui son favorables. La tolerancia es la voluntad emocional de asumir riesgo y el dolor ante las perdidas, que aqui es baja (guia ADDP, numeral 2.5.4)."
+  },
+  {
+    "id": "ADP-G20",
+    "materia": "AdminPortafolios",
+    "pregunta": "Una accion cotiza a $20.000, se espera un dividendo de $1.200 el proximo ano y los dividendos crecerian al 4% anual. Segun el modelo de descuento de dividendos, cual es la tasa de retorno requerida (RRR)?",
+    "opciones": {
+      "A": "10,0%",
+      "B": "6,0%",
+      "C": "4,0%",
+      "D": "2,0%"
+    },
+    "respuesta": "A",
+    "explicacion": "RRR = E(D)/P + g = 1.200/20.000 + 4% = 6% + 4% = 10% (guia ADDP, formula 1)."
+  },
+  {
+    "id": "ADP-G21",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, la tasa de retorno requerida (RRR) de un inversionista:",
+    "opciones": {
+      "A": "Es la misma para todos los inversionistas del mercado",
+      "B": "Siempre es igual a la tasa de los TES",
+      "C": "Es el rendimiento minimo que acepta como compensacion por el riesgo, y se espera que sea inferior al retorno esperado del portafolio",
+      "D": "Debe ser superior al retorno esperado del portafolio para que la inversion tenga sentido"
+    },
+    "respuesta": "C",
+    "explicacion": "La RRR es el rendimiento minimo aceptado por asumir un nivel de riesgo; es una medida del costo de oportunidad, distinta para cada inversionista. Se espera que sea inferior al retorno esperado del portafolio; de lo contrario no tendria sentido invertir (guia ADDP, numeral 2.5.5)."
+  },
+  {
+    "id": "ADP-G22",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV (CFA, 2014), el proceso de inversion se compone de las siguientes etapas:",
+    "opciones": {
+      "A": "Emision, colocacion y liquidacion",
+      "B": "Perfilamiento, venta del producto y cobro de comisiones",
+      "C": "Compra, mantenimiento y venta de los activos",
+      "D": "Planeacion (declaracion del plan de inversion), ejecucion (asset allocation y security selection) y retroalimentacion (monitoreo, rebalanceo y medicion de desempeno)"
+    },
+    "respuesta": "D",
+    "explicacion": "Tras definir objetivos y perfil de riesgo, el proceso de inversion tiene tres etapas: planeacion, ejecucion o construccion del portafolio (asignacion y seleccion de activos) y retroalimentacion (monitoreo, rebalanceo, medicion de desempeno e informes) (guia ADDP, numeral 2.6.3)."
+  },
+  {
+    "id": "ADP-G23",
+    "materia": "AdminPortafolios",
+    "pregunta": "La seleccion pasiva de activos mediante la indexacion del portafolio parte del supuesto de que:",
+    "opciones": {
+      "A": "Los mercados son eficientes, por lo que buscar el momento oportuno (market timing) es costoso y no genera rendimientos razonables",
+      "B": "Los analistas pueden detectar sistematicamente activos mal valorados",
+      "C": "El acceso a informacion privada permite superar al mercado",
+      "D": "El riesgo sistematico se elimina con un portafolio indexado"
+    },
+    "respuesta": "A",
+    "explicacion": "La indexacion supone mercados eficientes y que un portafolio bien diversificado elimina el riesgo NO sistematico. Su principal ventaja son los costos minimos de transaccion y de busqueda de informacion (guia ADDP, numeral 2.6.3, security selection)."
+  },
+  {
+    "id": "ADP-G24",
+    "materia": "AdminPortafolios",
+    "pregunta": "Que estrategia activa de seleccion de activos usa la informacion grafica de precios y volumenes para tratar de anticipar la direccion de los movimientos futuros de los precios?",
+    "opciones": {
+      "A": "Analisis fundamental",
+      "B": "Analisis tecnico",
+      "C": "Acceso a informacion privada",
+      "D": "Indexacion"
+    },
+    "respuesta": "B",
+    "explicacion": "El analisis tecnico usa graficas de precios y volumenes. El fundamental usa informacion publica y variables macroeconomicas para identificar activos subvalorados (guia ADDP, numeral 2.6.3)."
+  },
+  {
+    "id": "ADP-G25",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun el estudio de Meir Statman (1987) citado en la guia AMV, aproximadamente a partir de cuantas acciones el beneficio adicional de la diversificacion tiende a ser nulo en el mercado estadounidense?",
+    "opciones": {
+      "A": "5",
+      "B": "10",
+      "C": "30",
+      "D": "500"
+    },
+    "respuesta": "C",
+    "explicacion": "Statman mostro que despues de alrededor de 30 acciones el beneficio de diversificacion tiende a cero: el riesgo no sistematico ya esta diversificado y solo queda el riesgo sistematico (guia ADDP, numeral 3.1.2)."
+  },
+  {
+    "id": "ADP-G26",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un inversionista compra una accion a $4.000. Un ano despues la accion vale $4.300 y durante ese ano pago un dividendo de $100. Cual fue el retorno del periodo de tenencia (HPR)?",
+    "opciones": {
+      "A": "7,5%",
+      "B": "2,5%",
+      "C": "9,1%",
+      "D": "10,0%"
+    },
+    "respuesta": "D",
+    "explicacion": "HPR = (Valor final - Valor inicial + Flujos de caja) / Valor inicial = (4.300 - 4.000 + 100) / 4.000 = 400 / 4.000 = 10% (guia ADDP, formula 3)."
+  },
+  {
+    "id": "ADP-G27",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un analista plantea tres escenarios para una accion: optimista (probabilidad 30%, retorno 20%), moderado (probabilidad 50%, retorno 8%) y negativo (probabilidad 20%, retorno -10%). Cual es el retorno esperado?",
+    "opciones": {
+      "A": "6,0%",
+      "B": "8,0%",
+      "C": "10,0%",
+      "D": "12,0%"
+    },
+    "respuesta": "B",
+    "explicacion": "E(r) = suma de probabilidad x retorno = 0,30 x 20% + 0,50 x 8% + 0,20 x (-10%) = 6% + 4% - 2% = 8%. El 6% seria el promedio simple sin ponderar por probabilidades (guia ADDP, formula 4)."
+  },
+  {
+    "id": "ADP-G28",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un portafolio invierte 30% en el activo A (retorno esperado 6%) y 70% en el activo B (retorno esperado 14%). Cual es el retorno esperado del portafolio?",
+    "opciones": {
+      "A": "8,4%",
+      "B": "10,0%",
+      "C": "11,6%",
+      "D": "20,0%"
+    },
+    "respuesta": "C",
+    "explicacion": "E(rp) = 0,30 x 6% + 0,70 x 14% = 1,8% + 9,8% = 11,6%. El 8,4% resulta de invertir los pesos por error (guia ADDP, formula 5)."
+  },
+  {
+    "id": "ADP-G29",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un portafolio invierte 60% en el activo A (desviacion estandar 10%) y 40% en el activo B (desviacion estandar 20%). La correlacion entre A y B es 0,5. Cual es aproximadamente la desviacion estandar del portafolio?",
+    "opciones": {
+      "A": "14,0%",
+      "B": "10,0%",
+      "C": "8,1%",
+      "D": "12,2%"
+    },
+    "respuesta": "D",
+    "explicacion": "Var = 0,6^2 x 10%^2 + 0,4^2 x 20%^2 + 2 x 0,6 x 0,4 x 0,5 x 10% x 20% = 0,0036 + 0,0064 + 0,0048 = 0,0148; desviacion = raiz(0,0148) = 12,2%. Es menor que el promedio ponderado (14%) por el beneficio de diversificacion, ya que la correlacion es menor que 1 (guia ADDP, formula 8)."
+  },
+  {
+    "id": "ADP-G30",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, manteniendo lo demas constante, el VaR de un portafolio AUMENTA cuando:",
+    "opciones": {
+      "A": "Aumenta la volatilidad, se amplia la ventana de tiempo o se eleva el nivel de confianza",
+      "B": "Disminuye la ventana de tiempo del analisis",
+      "C": "Disminuye el nivel de confianza",
+      "D": "Disminuye la volatilidad del portafolio"
+    },
+    "respuesta": "A",
+    "explicacion": "El VaR depende de la volatilidad, la ventana de tiempo y el nivel de confianza; aumentos en cualquiera de los tres aumentan el VaR (guia ADDP, numeral 3.1.5)."
+  },
+  {
+    "id": "ADP-G31",
+    "materia": "AdminPortafolios",
+    "pregunta": "El portafolio X tiene un retorno esperado de 11% y una desviacion estandar de 9%. El portafolio Y tiene un retorno esperado de 11% y una desviacion estandar de 7%. Segun el enfoque de Markowitz:",
+    "opciones": {
+      "A": "X domina a Y porque asume mas riesgo",
+      "B": "Y domina a X porque ofrece el mismo retorno con menor riesgo",
+      "C": "El inversionista es indiferente porque ambos rinden lo mismo",
+      "D": "No se puede concluir sin conocer el beta de cada portafolio"
+    },
+    "respuesta": "B",
+    "explicacion": "Con igual retorno, el portafolio de menor desviacion estandar es mas eficiente y domina al otro. Un inversionista averso al riesgo nunca elegiria X (guia ADDP, numeral 3.2.4)."
+  },
+  {
+    "id": "ADP-G32",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la capital market line (CML), un inversionista con alta tolerancia al riesgo que quiere un retorno esperado superior al del portafolio de mercado puede:",
+    "opciones": {
+      "A": "Invertir el 100% en el activo libre de riesgo",
+      "B": "Comprar solo activos con beta igual a cero",
+      "C": "Tomar dinero prestado a la tasa libre de riesgo e invertirlo en el portafolio de mercado (apalancarse)",
+      "D": "Vender en corto el portafolio de mercado"
+    },
+    "respuesta": "C",
+    "explicacion": "Sobre la CML, los inversionistas menos tolerantes combinan activo libre de riesgo y portafolio de mercado (prestan), y los mas tolerantes toman prestado a la tasa libre de riesgo para invertir mas en el portafolio de mercado (guia ADDP, numeral 3.2.5, grafico 9)."
+  },
+  {
+    "id": "ADP-G33",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual es la principal ventaja del modelo de Black-Litterman frente al modelo de Markowitz, segun la guia AMV?",
+    "opciones": {
+      "A": "Permite incorporar la vision (views) del administrador sobre el mercado en la optimizacion",
+      "B": "No requiere estimar covarianzas entre los activos",
+      "C": "Es matematicamente mas sencillo",
+      "D": "No supone que los retornos sigan una distribucion normal"
+    },
+    "respuesta": "A",
+    "explicacion": "Black-Litterman (1990) incorpora al modelo media-varianza las estimaciones propias del administrador (views), partiendo de los retornos implicitos de un benchmark que se supone eficiente. Es matematicamente mas complejo y supone retornos normales (guia ADDP, numeral 3.2.5)."
+  },
+  {
+    "id": "ADP-G34",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un portafolio invierte 50% en una accion con beta 1,4, 30% en una accion con beta 0,8 y 20% en un activo con beta 0. Cual es el beta del portafolio?",
+    "opciones": {
+      "A": "0,73",
+      "B": "1,00",
+      "C": "2,20",
+      "D": "0,94"
+    },
+    "respuesta": "D",
+    "explicacion": "El beta de un portafolio es el promedio ponderado de los betas: 0,5 x 1,4 + 0,3 x 0,8 + 0,2 x 0 = 0,70 + 0,24 + 0 = 0,94. El 0,73 es el promedio simple sin ponderar (guia ADDP, numeral 3.3.3)."
+  },
+  {
+    "id": "ADP-G35",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, una accion de una empresa de servicios publicos con un beta cercano a 0 corresponde a:",
+    "opciones": {
+      "A": "Un negocio muy ciclico, que amplifica los movimientos del mercado",
+      "B": "Un activo con el mismo riesgo sistematico que el portafolio de mercado",
+      "C": "Un negocio defensivo, cuyo rendimiento es relativamente estable sin importar lo que haga el mercado",
+      "D": "Un activo sin ningun tipo de riesgo"
+    },
+    "respuesta": "C",
+    "explicacion": "Los betas cercanos a 0 corresponden a negocios defensivos y los superiores a 1 a sectores mas ciclicos; el portafolio de mercado tiene beta 1. Un beta cercano a 0 no elimina el riesgo no sistematico (guia ADDP, numeral 3.3.1)."
+  },
+  {
+    "id": "ADP-G36",
+    "materia": "AdminPortafolios",
+    "pregunta": "La tasa libre de riesgo es 7%, la prima de riesgo de mercado es 7,2% y el beta de una accion petrolera es 1,2. Segun el CAPM, cual es su retorno esperado?",
+    "opciones": {
+      "A": "15,64%",
+      "B": "14,20%",
+      "C": "8,64%",
+      "D": "16,00%"
+    },
+    "respuesta": "A",
+    "explicacion": "Retorno esperado = Rf + beta x prima de riesgo de mercado = 7% + 1,2 x 7,2% = 7% + 8,64% = 15,64% (guia ADDP, formula 9)."
+  },
+  {
+    "id": "ADP-G37",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual es la principal diferencia entre la arbitrage pricing theory (APT) de Stephen Ross (1976) y el CAPM?",
+    "opciones": {
+      "A": "El APT solo aplica a titulos de renta fija",
+      "B": "El APT explica el retorno esperado con varios factores, mientras que el CAPM usa un unico factor (beta)",
+      "C": "El APT supone que existen oportunidades de arbitraje permanentes",
+      "D": "El APT no considera el riesgo sistematico"
+    },
+    "respuesta": "B",
+    "explicacion": "El APT es una extension o alternativa al CAPM que usa varios factores para describir la relacion riesgo-retorno. Sus supuestos: los retornos se explican por un modelo de factores, hay activos suficientes para diversificar el riesgo no sistematico y no existen oportunidades de arbitraje (guia ADDP, numeral 3.4)."
+  },
+  {
+    "id": "ADP-G38",
+    "materia": "AdminPortafolios",
+    "pregunta": "En el modelo de tres factores de Fama y French, el factor HML (high minus low) mide:",
+    "opciones": {
+      "A": "La diferencia de retorno entre empresas pequenas y grandes",
+      "B": "El exceso de retorno del mercado sobre la tasa libre de riesgo",
+      "C": "La diferencia de retorno entre activos con tendencia alcista y bajista",
+      "D": "La diferencia de retorno entre empresas con alta y baja razon valor en libros/valor de mercado (B/M)"
+    },
+    "respuesta": "D",
+    "explicacion": "Fama y French agregan al factor de mercado el SMB (small minus big, tamano) y el HML (high minus low, razon B/M). HML compensa el riesgo de invertir en empresas con dificultades financieras (guia ADDP, numeral 3.4.2)."
+  },
+  {
+    "id": "ADP-G39",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, una empresa con una razon book to market (B/M) ALTA generalmente:",
+    "opciones": {
+      "A": "Presenta dificultades financieras o malos prospectos, tiene mayor riesgo y tiende a ofrecer un retorno mayor",
+      "B": "Es una empresa solida y en crecimiento, con menor retorno esperado",
+      "C": "No tiene ninguna relacion con el retorno de la accion",
+      "D": "Tiene un costo de capital mas bajo que el promedio"
+    },
+    "respuesta": "A",
+    "explicacion": "Una razon B/M alta suele indicar dificultades financieras (distress) o malos prospectos segun el mercado, mayor riesgo, mayor retorno y mayor costo de capital. Una B/M baja indica empresas solidas y en crecimiento (guia ADDP, numeral 3.4.2)."
+  },
+  {
+    "id": "ADP-G40",
+    "materia": "AdminPortafolios",
+    "pregunta": "Si un mercado es eficiente en su forma DEBIL, segun la guia AMV:",
+    "opciones": {
+      "A": "Toda la informacion privilegiada ya esta reflejada en los precios",
+      "B": "No sirve analizar las series historicas de precios para encontrar activos mal valorados, porque ese comportamiento ya esta contenido en el precio",
+      "C": "El analisis tecnico garantiza retornos extraordinarios",
+      "D": "La informacion de los estados financieros nunca se refleja en los precios"
+    },
+    "respuesta": "B",
+    "explicacion": "En la forma debil los precios siguen caminos aleatorios y el comportamiento historico ya esta en el precio. En la semifuerte, ademas, toda la informacion publica ya esta descontada; en la fuerte, toda la informacion, incluida la privilegiada (guia ADDP, numeral 3.5.2)."
+  },
+  {
+    "id": "ADP-G41",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual de las siguientes es una aplicacion practica de la hipotesis de mercados eficientes para los administradores de portafolios, segun la guia AMV?",
+    "opciones": {
+      "A": "Rotar con frecuencia el portafolio para aprovechar las noticias del dia",
+      "B": "Concentrar el portafolio en las acciones mas recomendadas por los analistas",
+      "C": "Mantener portafolios diversificados por largos periodos de tenencia y tener escepticismo sobre las recomendaciones de los analistas",
+      "D": "Hacer market timing para entrar y salir del mercado"
+    },
+    "respuesta": "C",
+    "explicacion": "Las aplicaciones de la HME son: diversificar (acciones, bonos y otros activos), comprar y mantener a largo plazo en lugar de negociar activamente, y desconfiar de que las recomendaciones de los analistas le ganen al mercado (guia ADDP, numeral 3.5.2)."
+  },
+  {
+    "id": "ADP-G42",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la teoria de la perspectiva de Kahneman y Tversky (1979), las personas:",
+    "opciones": {
+      "A": "Son aversas al riesgo frente a las ganancias y tomadoras de riesgo frente a las perdidas",
+      "B": "Son siempre neutrales al riesgo",
+      "C": "Son aversas al riesgo frente a las perdidas y tomadoras de riesgo frente a las ganancias",
+      "D": "Siempre eligen la opcion con mayor valor esperado"
+    },
+    "respuesta": "A",
+    "explicacion": "Ante ganancias, la mayoria prefiere lo seguro (por ejemplo, $800 seguros frente a 80% de recibir $1.000); ante perdidas, prefiere arriesgar. Esta asimetria se explica por la aversion a las perdidas (guia ADDP, numeral 3.6.2)."
+  },
+  {
+    "id": "ADP-G43",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, Kahneman y Tversky (1979) demostraron que el impacto psicologico de una perdida es aproximadamente cuantas veces el impacto de una ganancia del mismo monto?",
+    "opciones": {
+      "A": "0,5 veces",
+      "B": "1 vez",
+      "C": "10 veces",
+      "D": "2,5 veces"
+    },
+    "respuesta": "D",
+    "explicacion": "La guia senala que el impacto psicologico de una perdida es 2,5 veces mayor que el de una ganancia del mismo monto (sesgo de aversion a las perdidas, numeral 3.6.3)."
+  },
+  {
+    "id": "ADP-G44",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, cual es la consecuencia tipica del sesgo de exceso de confianza en un inversionista?",
+    "opciones": {
+      "A": "Mantener demasiado tiempo las inversiones con perdidas",
+      "B": "Realizar una mayor cantidad de transacciones y estimar inadecuadamente los retornos esperados y el riesgo",
+      "C": "No actualizar los pronosticos ante nueva informacion",
+      "D": "Copiar las decisiones de otros inversionistas"
+    },
+    "respuesta": "B",
+    "explicacion": "El exceso de confianza lleva a operar mas y a estimar mal retornos y riesgo; Barber y Odean (2001) mostraron que los hombres operaban mas y reducian mas sus rendimientos. Mantener perdedoras es aversion a las perdidas; no actualizar es conservatismo; copiar a otros es comportamiento de manada (guia ADDP, numerales 3.6.3 y 3.6.5)."
+  },
+  {
+    "id": "ADP-G45",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un analista recibe resultados trimestrales muy negativos de una empresa, pero practicamente no modifica su proyeccion de utilidades porque prefiere mantener su estimacion anterior. Este comportamiento corresponde al sesgo de:",
+    "opciones": {
+      "A": "Representatividad",
+      "B": "Comportamiento de manada",
+      "C": "Conservatismo",
+      "D": "Exceso de confianza"
+    },
+    "respuesta": "C",
+    "explicacion": "El conservatismo es un sesgo cognitivo: ante nueva informacion, la persona prefiere no incorporarla o la subestima, lo que lleva a una lenta actualizacion de los pronosticos (guia ADDP, numerales 3.6.4 y 3.6.5)."
+  },
+  {
+    "id": "ADP-G46",
+    "materia": "AdminPortafolios",
+    "pregunta": "Despues de dos trimestres de fuertes alzas, un inversionista concluye que una accion seguira subiendo indefinidamente, sin considerar lo pequena que es la muestra. Este es un ejemplo del sesgo de:",
+    "opciones": {
+      "A": "Representatividad",
+      "B": "Conservatismo",
+      "C": "Status quo",
+      "D": "Aversion a las perdidas"
+    },
+    "respuesta": "A",
+    "explicacion": "La representatividad lleva a inferir patrones a partir de muestras recientes o pequenas; Bondt y Thaler (1985) mostraron que por eso los mercados tienden a sobrerreaccionar ante noticias inesperadas (guia ADDP, numeral 3.6.4)."
+  },
+  {
+    "id": "ADP-G47",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un inversionista rechaza aceptar una perdida segura de $3 millones, pero acepta una alternativa con 60% de probabilidad de perder $5 millones y 40% de no perder nada, aunque ambas tienen el mismo valor esperado. Segun la guia AMV, este es un ejemplo del sesgo cognitivo de:",
+    "opciones": {
+      "A": "Confirmacion",
+      "B": "Dependencia de la forma",
+      "C": "Conservatismo",
+      "D": "Exceso de confianza"
+    },
+    "respuesta": "B",
+    "explicacion": "Valor esperado de la segunda opcion = 60% x $5 millones = $3 millones, igual a la perdida segura. La dependencia de la forma indica que la manera de presentar la situacion afecta la decision; la guia usa el ejemplo de $7.500 seguros frente a 75% de perder $10.000 (numeral 3.6.4)."
+  },
+  {
+    "id": "ADP-G48",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la clasificacion del CFA Institute usada en la guia AMV, cual de los siguientes es un sesgo EMOCIONAL?",
+    "opciones": {
+      "A": "Conservatismo",
+      "B": "Confirmacion",
+      "C": "Representatividad",
+      "D": "Status quo"
+    },
+    "respuesta": "D",
+    "explicacion": "Sesgos emocionales: exceso de confianza, aversion a las perdidas, status quo y comportamiento de manada. Sesgos cognitivos: conservatismo, representatividad, confirmacion y dependencia de la forma (guia ADDP, numerales 3.6.3 a 3.6.5)."
+  },
+  {
+    "id": "ADP-G49",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un indice ponderado por capitalizacion bursatil tiene tres acciones: X con capitalizacion de $60 billones, Y con $30 billones y Z con $10 billones. Cual es el peso de Y en el indice?",
+    "opciones": {
+      "A": "33,3%",
+      "B": "30,0%",
+      "C": "50,0%",
+      "D": "10,0%"
+    },
+    "respuesta": "B",
+    "explicacion": "Peso = capitalizacion de la accion / capitalizacion total del indice = 30 / (60 + 30 + 10) = 30%. El 33,3% corresponderia a un indice de ponderacion equitativa (guia ADDP, numeral 4.1.1)."
+  },
+  {
+    "id": "ADP-G50",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, cual es una diferencia entre un ETF y un fondo mutuo convencional?",
+    "opciones": {
+      "A": "Los ETF no buscan seguir el rendimiento de ningun indice",
+      "B": "Los fondos mutuos se pueden negociar a lo largo del dia como una accion",
+      "C": "Los ETF se pueden negociar a lo largo del dia como cualquier accion, mientras que los fondos mutuos solo se compran o venden al final del dia, cuando se calcula su valor patrimonial",
+      "D": "Los ETF siempre son mas costosos que los fondos mutuos"
+    },
+    "respuesta": "C",
+    "explicacion": "El ETF combina caracteristicas de fondos mutuos y acciones: se negocia de forma continua en el dia, suele ser mas barato y, en otros mercados, permite venta en corto o compra con margen. En Colombia hay restricciones a la venta en corto y no se puede comprar con margen en el mercado de contado (guia ADDP, numeral 4.1.2)."
+  },
+  {
+    "id": "ADP-G51",
+    "materia": "AdminPortafolios",
+    "pregunta": "Cual de las siguientes es una DESVENTAJA de la gestion activa de portafolios, segun la guia AMV?",
+    "opciones": {
+      "A": "Tarifas mas altas y mayor riesgo al desviarse de la composicion del indice de referencia",
+      "B": "Flexibilidad para pasar a posiciones defensivas en mercados volatiles",
+      "C": "Mas opciones de trading, como coberturas con opciones o ventas en corto",
+      "D": "Posibilidad de compensar ganancias y perdidas con fines fiscales"
+    },
+    "respuesta": "A",
+    "explicacion": "Las desventajas de la inversion activa son tarifas mas altas, aumento del riesgo (sobre todo con apalancamiento) y exposicion a modas y tendencias. Las demas opciones son ventajas (guia ADDP, numeral 4.2.1)."
+  },
+  {
+    "id": "ADP-G52",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, en que tipo de mercado es mas probable que la gestion activa agregue valor frente a la pasiva?",
+    "opciones": {
+      "A": "En mercados accionarios maduros y profundos, como los de Estados Unidos y el Reino Unido",
+      "B": "En mercados con amplia informacion de investigacion y analisis",
+      "C": "En ningun mercado, porque la gestion pasiva siempre supera a la activa",
+      "D": "En mercados menos eficientes y con menor analisis, como los mercados emergentes"
+    },
+    "respuesta": "D",
+    "explicacion": "En mercados muy maduros es dificil detectar oportunidades y superar la estrategia pasiva; en mercados menos eficientes, como los emergentes, la experiencia del administrador si puede ser premiada (guia ADDP, numeral 4.2.1)."
+  },
+  {
+    "id": "ADP-G53",
+    "materia": "AdminPortafolios",
+    "pregunta": "Que inversion alternativa corresponde a fondos que negocian activos relativamente liquidos con estrategias como cuantitativas, neutrales al mercado o de acciones largas y cortas, y que estan disponibles solo para inversionistas institucionales y personas de alto patrimonio?",
+    "opciones": {
+      "A": "Private equity",
+      "B": "Hedge funds",
+      "C": "Deuda privada",
+      "D": "Real estate"
+    },
+    "respuesta": "B",
+    "explicacion": "Esa es la descripcion de los hedge funds o fondos de cobertura. El private equity invierte en empresas que no cotizan en bolsa; la deuda privada financia empresas por fuera de prestamos bancarios y mercados abiertos (guia ADDP, numeral 4.2.2)."
+  },
+  {
+    "id": "ADP-G54",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, las materias primas (commodities) como inversion alternativa se consideran:",
+    "opciones": {
+      "A": "Una cobertura contra la inflacion",
+      "B": "Un activo libre de riesgo",
+      "C": "Un instrumento de renta fija",
+      "D": "Un activo con la misma correlacion que las acciones"
+    },
+    "respuesta": "A",
+    "explicacion": "Las materias primas (productos agricolas, petroleo, gas natural, metales) se consideran una cobertura contra la inflacion (guia ADDP, numeral 4.2.2)."
+  },
+  {
+    "id": "ADP-G55",
+    "materia": "AdminPortafolios",
+    "pregunta": "Una empresa planea comprar materias primas dentro de 6 meses y teme que su precio suba. Segun la guia AMV, la estructura de cobertura adecuada es:",
+    "opciones": {
+      "A": "Una cobertura de venta",
+      "B": "No cubrirse, porque las coberturas solo aplican a portafolios",
+      "C": "Una cobertura de compra",
+      "D": "Vender en corto las materias primas en el mercado de contado"
+    },
+    "respuesta": "C",
+    "explicacion": "La cobertura de compra se usa cuando se planea comprar un activo en el futuro y se busca reducir el riesgo de alzas de precio. La de venta la usa un vendedor que quiere fijar un precio para cubrirse de caidas (guia ADDP, numeral 4.2.3)."
+  },
+  {
+    "id": "ADP-G56",
+    "materia": "AdminPortafolios",
+    "pregunta": "A diferencia del beta, el alfa permite medir:",
+    "opciones": {
+      "A": "La sensibilidad del portafolio frente al mercado",
+      "B": "El riesgo de liquidez del portafolio",
+      "C": "La duracion del componente de renta fija",
+      "D": "La capacidad del administrador para superar el indice de referencia o benchmark"
+    },
+    "respuesta": "D",
+    "explicacion": "El alfa mide la diferencia entre el rendimiento obtenido y el esperado dado el riesgo (beta), es decir, la capacidad del administrador para superar su benchmark. Se usa como criterio en las estrategias activas (guia ADDP, numeral 4.2.4)."
+  },
+  {
+    "id": "ADP-G57",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun Reilly y Brown, citados en la guia AMV, cual de las siguientes NO es una caracteristica de un benchmark aceptable?",
+    "opciones": {
+      "A": "Que sea preciso: sus activos y ponderaciones se senalan claramente",
+      "B": "Que sea replicable: es posible comprarlo con una estrategia pasiva",
+      "C": "Que se construya al final del periodo de evaluacion, para que refleje los resultados obtenidos",
+      "D": "Que sea medible: su rendimiento se puede calcular de manera regular"
+    },
+    "respuesta": "C",
+    "explicacion": "Un benchmark aceptable es preciso, replicable, medible, apropiado (consistente con la estrategia) y construido ANTES de empezar el periodo de evaluacion. Por eso una estrategia iniciada en 2007 no podria usar el MSCI COLCAP, lanzado en enero de 2008 (guia ADDP, numeral 5.1)."
+  },
+  {
+    "id": "ADP-G58",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un portafolio invierte 60% en acciones de alta liquidez del mercado colombiano y 40% en TES de largo plazo. Segun la guia AMV, un benchmark adecuado seria:",
+    "opciones": {
+      "A": "60% MSCI COLCAP y 40% COLTES LP",
+      "B": "100% MSCI COLCAP",
+      "C": "100% S&P 500",
+      "D": "50% IBEX 35 y 50% COLTES LP"
+    },
+    "respuesta": "A",
+    "explicacion": "Un benchmark combinado debe reflejar los activos y la estrategia del portafolio: el MSCI COLCAP para la renta variable colombiana y el COLTES LP para los TES de largo plazo, con las mismas ponderaciones (guia ADDP, numeral 5.1.1)."
+  },
+  {
+    "id": "ADP-G59",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un fondo rindio 12% en el ano, con una desviacion estandar de 10% y un beta de 0,8. La tasa libre de riesgo fue 6%. Cual es su ratio de Sharpe?",
+    "opciones": {
+      "A": "1,20",
+      "B": "0,60",
+      "C": "7,50%",
+      "D": "0,75"
+    },
+    "respuesta": "B",
+    "explicacion": "Sharpe = (Rp - Rf) / desviacion estandar = (12% - 6%) / 10% = 0,60. El 7,50% seria la razon de Treynor, que divide el exceso de retorno por el beta (guia ADDP, formula 13)."
+  },
+  {
+    "id": "ADP-G60",
+    "materia": "AdminPortafolios",
+    "pregunta": "Un fondo rindio 12% en el ano, con una desviacion estandar de 10% y un beta de 0,8. La tasa libre de riesgo fue 6%. Cual es su razon de Treynor?",
+    "opciones": {
+      "A": "0,60",
+      "B": "15,00%",
+      "C": "4,80%",
+      "D": "7,50%"
+    },
+    "respuesta": "D",
+    "explicacion": "Treynor = (Rp - Rf) / beta = (12% - 6%) / 0,8 = 7,50% por unidad de riesgo sistematico. Es mas relevante que Sharpe para portafolios diversificados, donde importa el riesgo sistematico y no el total (guia ADDP, formula 15)."
+  },
+  {
+    "id": "ADP-G61",
+    "materia": "AdminPortafolios",
+    "pregunta": "El tracking error de un portafolio mide:",
+    "opciones": {
+      "A": "La volatilidad (desviacion estandar) de la diferencia entre la rentabilidad del portafolio y la de su benchmark",
+      "B": "El retorno total del portafolio en el periodo",
+      "C": "La sensibilidad del portafolio frente al mercado",
+      "D": "La maxima perdida esperada con un nivel de confianza dado"
+    },
+    "respuesta": "A",
+    "explicacion": "El tracking error, tambien llamado riesgo gestor, es la desviacion estandar del alfa frente al benchmark y refleja la libertad del administrador para invertir por fuera del indice de referencia (guia ADDP, numeral 5.2.5)."
+  },
+  {
+    "id": "ADP-G62",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, un information ratio entre 0,40 y 0,60 se considera:",
+    "opciones": {
+      "A": "Sobresaliente y poco comun",
+      "B": "Aceptable, porque hubo alfa positivo sin un tracking error significativo",
+      "C": "Una senal de que el portafolio rindio por debajo del benchmark",
+      "D": "Un resultado imposible en la practica"
+    },
+    "respuesta": "B",
+    "explicacion": "Un information ratio entre 0,40 y 0,60 se considera aceptable; uno superior a 1 es poco comun y sobresaliente. Un information ratio positivo indica que se genero alfa (guia ADDP, numeral 5.3)."
+  },
+  {
+    "id": "ADP-G63",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la clasificacion de la guia AMV, el ratio de Sharpe, la razon de Treynor y el information ratio pertenecen a la categoria de:",
+    "opciones": {
+      "A": "Riesgo y retorno absoluto",
+      "B": "Riesgo y retorno relativo",
+      "C": "Retornos ajustados por riesgo",
+      "D": "Medidas de liquidez"
+    },
+    "respuesta": "C",
+    "explicacion": "Riesgo y retorno absoluto: retorno y desviacion estandar. Riesgo y retorno relativo: alfa, tracking error y beta. Retornos ajustados por riesgo: Sharpe, Treynor e information ratio (guia ADDP, numeral 5.3)."
+  },
+  {
+    "id": "ADP-G64",
+    "materia": "AdminPortafolios",
+    "pregunta": "El benchmark de una estrategia es 50% acciones (retorno 18%) y 50% renta fija (retorno 8%). El administrador invirtio 70% en acciones y 30% en renta fija. Segun la metodologia de la guia AMV, cual es el alfa total por asset allocation?",
+    "opciones": {
+      "A": "-2,0%",
+      "B": "+1,0%",
+      "C": "0,0%",
+      "D": "+2,0%"
+    },
+    "respuesta": "D",
+    "explicacion": "Retorno del benchmark = 0,5 x 18% + 0,5 x 8% = 13%. Acciones: (70% - 50%) x (18% - 13%) = +1,0%. Renta fija: (30% - 50%) x (8% - 13%) = +1,0%. Total = +2,0% (guia ADDP, formula 18)."
+  },
+  {
+    "id": "ADP-G65",
+    "materia": "AdminPortafolios",
+    "pregunta": "Una accion pesa 10% en el indice de referencia y 6% en el fondo (infraponderada). La accion rindio 5% y el indice rindio 12% en total. Segun la metodologia de la guia AMV, cual es el alfa por security selection de esta decision?",
+    "opciones": {
+      "A": "-0,28%",
+      "B": "+0,28%",
+      "C": "-0,20%",
+      "D": "0,00%"
+    },
+    "respuesta": "B",
+    "explicacion": "Alpha security = (Peso en el fondo - Peso en el benchmark) x (Rendimiento del activo - Rendimiento total del benchmark) = (6% - 10%) x (5% - 12%) = (-4%) x (-7%) = +0,28%. Infraponderar una accion que rindio menos que el benchmark genera alfa positivo (guia ADDP, numeral 5.4.3)."
+  },
+  {
+    "id": "ADP-G66",
+    "materia": "AdminPortafolios",
+    "pregunta": "Segun la guia AMV, que decisiones de asset allocation generan valor agregado (alfa) frente al benchmark?",
+    "opciones": {
+      "A": "Sobreponderar las clases de activo con retornos inferiores al benchmark",
+      "B": "Mantener exactamente las mismas ponderaciones del benchmark",
+      "C": "Sobreponderar las clases de activo con retornos superiores al benchmark e infraponderar las de retornos inferiores",
+      "D": "Infraponderar todas las clases de activo por igual"
+    },
+    "respuesta": "C",
+    "explicacion": "Generan alfa las decisiones de sobreponderar activos con retornos por encima del portafolio de referencia e infraponderar los que rinden por debajo. Mantener los mismos pesos del benchmark genera alfa de asignacion igual a cero (guia ADDP, numeral 5.4.2)."
+  }
+]
